@@ -186,7 +186,8 @@ svg{display:block}
    LA RUE
    ========================================================= */
 .street{position:relative;overflow:clip;background:var(--sky);--em:min(1.6svh,2.7vw,16px);--gh:17svh;transition:background .6s}
-.street-stage{position:sticky;top:0;z-index:1;height:100svh;overflow:hidden;background:var(--sky);transition:background .6s}
+.street-stage{position:sticky;top:0;z-index:1;height:100svh;overflow:hidden;background:var(--sky);transition:background .6s;touch-action:pan-y pinch-zoom}   /* le balayage sur le côté est géré par main.js */
+.dragging,.dragging *{-webkit-user-select:none;user-select:none;cursor:grabbing!important}
 /* Safari sur iPhone montre la page sous sa barre du bas : on y prolonge le trottoir, sinon le ciel réapparaît sous la rue.
    La rue coupe ce qui dépasse (overflow:clip), pour qu'il ne déborde pas sur la section suivante. */
 .street-floor{display:block;position:sticky;top:100svh;height:240px;margin-bottom:-240px;background:var(--ground);transition:background .6s}

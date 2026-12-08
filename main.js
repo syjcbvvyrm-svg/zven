@@ -296,6 +296,100 @@ function updateStreet() {
   tgtX = -clamp(-r.top / (span || 1)) * maxX;
 }
 
+/* La rue se parcourt aussi sur le côté : pavé tactile ou molette horizontale, doigt, souris qu'on glisse, flèches du clavier.
+   Un pixel sur le côté vaut un pixel de défilement vertical : c'est la même rue, on y entre juste par un autre geste. */
+let direct = false, glide = 0, gLast = 0, gT = 0, gV = 0;
+let INSTANT = 'instant'; try { scrollTo({ top: scrollY, behavior: 'instant' }); } catch { INSTANT = 'auto'; }
+const jump = d => scrollTo({ top: scrollY + d, behavior: INSTANT });
+const stopGlide = () => cancelAnimationFrame(glide);
+function dragStart(x, t) { stopGlide(); gLast = x; gT = t; gV = 0; direct = true; }
+function dragMove(x, t) {
+  const dx = gLast - x, dt = Math.max(1, t - gT);
+  gV = .7 * (dx / dt) + .3 * gV;          // vitesse lissée, en pixels par milliseconde
+  gLast = x; gT = t; jump(dx);
+}
+function dragEnd(t) {
+  direct = false;
+  if (RM || t - gT > 90 || Math.abs(gV) < .05) return;      // geste arrêté avant de lâcher : pas d'élan
+  let v = clamp(gV, -3, 3), last = performance.now();
+  const step = now => {
+    const dt = Math.min(34, now - last); last = now;
+    jump(v * dt); v *= Math.pow(.996, dt);
+    if (Math.abs(v) > .03) glide = requestAnimationFrame(step);
+  };
+  glide = requestAnimationFrame(step);
+}
+addEventListener('wheel', stopGlide, { passive: true });
+addEventListener('touchstart', stopGlide, { passive: true });
+
+// pavé tactile (deux doigts sur le côté) et molette horizontale ; Maj + molette compte aussi
+street.addEventListener('wheel', e => {
+  if (e.ctrlKey || !demo.hidden) return;
+  let dx = e.deltaX;
+  if (e.shiftKey && !dx) dx = e.deltaY;
+  else if (Math.abs(dx) <= Math.abs(e.deltaY)) return;        // geste vertical : le navigateur fait défiler tout seul
+  e.preventDefault();                                          // sinon le navigateur y voit « page précédente »
+  jump(dx * (e.deltaMode === 1 ? 32 : 1));
+}, { passive: false });
+
+// doigt : la scène ne laisse au navigateur que le défilement vertical (touch-action dans la feuille de style)
+let tX = 0, tY = 0, tDir = 0;      // 0 : pas encore décidé, 1 : sur le côté, -1 : vertical ou plusieurs doigts
+stage.addEventListener('touchstart', e => {
+  if (e.touches.length !== 1) { tDir = -1; return; }
+  tX = e.touches[0].clientX; tY = e.touches[0].clientY; tDir = 0;
+}, { passive: true });
+stage.addEventListener('touchmove', e => {
+  if (tDir < 0 || e.touches.length !== 1) return;
+  const x = e.touches[0].clientX, y = e.touches[0].clientY;
+  if (!tDir) {
+    const ax = Math.abs(x - tX), ay = Math.abs(y - tY);
+    if (ax < 8 && ay < 8) return;
+    tDir = ax > ay ? 1 : -1;
+    if (tDir < 0) return;
+    dragStart(x, e.timeStamp);
+  }
+  if (e.cancelable) e.preventDefault();
+  dragMove(x, e.timeStamp);
+}, { passive: false });
+const touchEnd = e => { if (tDir === 1) dragEnd(e.timeStamp); tDir = 0; };
+stage.addEventListener('touchend', touchEnd);
+stage.addEventListener('touchcancel', touchEnd);
+
+// souris : on attrape la rue et on la tire ; un vrai clic sur une vitrine reste un clic
+if (FINE) {
+  let mX = 0, mDown = false, mDrag = false;
+  stage.addEventListener('mousedown', e => {
+    if (e.button || e.target.closest('input,textarea,select,[contenteditable]')) return;
+    mDown = true; mDrag = false; mX = e.clientX;
+  });
+  addEventListener('mousemove', e => {
+    if (!mDown) return;
+    if (!mDrag) {
+      if (Math.abs(e.clientX - mX) < 6) return;
+      mDrag = true; root.classList.add('dragging'); getSelection().removeAllRanges(); dragStart(e.clientX, e.timeStamp);
+    }
+    e.preventDefault(); dragMove(e.clientX, e.timeStamp);
+  });
+  addEventListener('mouseup', e => {
+    if (!mDown) return; mDown = false;
+    if (mDrag) { root.classList.remove('dragging'); dragEnd(e.timeStamp); }
+  });
+  stage.addEventListener('click', e => { if (mDrag) { mDrag = false; e.preventDefault(); e.stopPropagation(); } }, true);
+  stage.addEventListener('dragstart', e => e.preventDefault());
+}
+
+// flèches gauche et droite, tant que la rue occupe l'écran et qu'on n'est pas en train d'écrire
+addEventListener('keydown', e => {
+  if ((e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') || e.altKey || e.metaKey || e.ctrlKey) return;
+  if (!demo.hidden || menu.classList.contains('open')) return;
+  const el = document.activeElement;
+  if (el && (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable)) return;
+  const r = street.getBoundingClientRect();
+  if (r.top > innerHeight * .4 || r.bottom < innerHeight * .6) return;
+  e.preventDefault(); stopGlide();
+  scrollBy({ top: (e.key === 'ArrowRight' ? 1 : -1) * innerWidth * .6, behavior: RM ? 'auto' : 'smooth' });
+});
+
 /* ---------------------------------------------------------
    Titres : apparition mot par mot
 --------------------------------------------------------- */
@@ -761,7 +855,7 @@ function frame(now) {
   // rue
   if (Math.abs(tgtX - curX) > .05) {
     // la rue suit le défilement de près (même vitesse à 60 ou 120 images/s), pour ne pas donner l'impression de traîner
-    curX = Math.abs(tgtX - curX) < .5 || RM ? tgtX : curX + (tgtX - curX) * (1 - Math.exp(-dt * 24));
+    curX = Math.abs(tgtX - curX) < .5 || RM || direct ? tgtX : curX + (tgtX - curX) * (1 - Math.exp(-dt * 24));   // tirée à la main, la rue colle au geste
     track.style.transform = `translate3d(${curX}px,0,0)`;
     clouds.forEach((c, i) => c.style.transform = `translate3d(${curX * (.12 + i * .06)}px,0,0)`);
     ground.style.setProperty('--gx', (((curX % 150) + 150) % 150) + 'px');
