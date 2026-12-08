@@ -523,8 +523,12 @@ html[data-theme=night] .foot{background:#05060F}
   .hero{padding-top:84px;gap:26px}
   .hero-foot{flex-direction:column;align-items:flex-start;gap:22px}
   .clock{max-width:none;width:100%}
-  .rig-hint{right:auto;left:calc(50% + var(--sw)*.58);top:calc(var(--sw)*.42);transform:rotate(-9deg);transform-origin:0 50%;font-size:16px}
+  /* sur téléphone, plus de place à droite de la pancarte : l'invitation passe dessous */
+  .rig-hint{right:auto;left:50%;top:calc(var(--sw)*.97);transform:translateX(-50%) rotate(-4deg);font-size:15px}
   .rig-hint svg{display:none}
+  /* la légende de la vitrine « à votre nom » passe sur deux lignes plutôt que de sortir de l'écran */
+  .s-you .cap{flex-wrap:wrap;max-width:100%;row-gap:8px}
+  .s-you .you-copy{top:calc(100% + 74px)}
   .manifesto{padding-bottom:210px}
   .stk-burst{right:4%;top:auto;bottom:70px}
   .stk-round{right:auto;left:6%;bottom:40px}
