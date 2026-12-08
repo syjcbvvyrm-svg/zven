@@ -27,12 +27,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Polices chargées sans bloquer l'affichage : le rideau apparaît tout de suite et les attend -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Besley:ital,wght@0,400..900;1,400..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap">
-<link id="fontCss" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Besley:ital,wght@0,400..900;1,400..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Besley:ital,wght@0,400..900;1,400..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap">
+<link id="fontCss" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap"></noscript>
 <style>html{background:#F1EADB}</style>
-<link rel="stylesheet" href="style.css?v=27">
-<link rel="stylesheet" href="demos.css?v=27">
+<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="demos.css?v=30">
 <noscript><style>.shutter{display:none}html.loading{overflow:auto}</style></noscript>
 </head>
 <body>
@@ -99,7 +99,9 @@
 
   <div class="hero-foot">
     <div class="hero-txt">
-      <p>Je crée des sites sur mesure pour les commerçants, artisans et indépendants. Beaux, rapides, et ouverts même quand le rideau est baissé.</p>
+      <p class="sr-only">Je crée des sites sur mesure pour les commerçants, artisans et indépendants. Beaux, rapides, et ouverts même quand le rideau est baissé.</p>
+      <!-- tableau à lettres de boulangerie : main.js pose chaque lettre, un peu de travers -->
+      <p class="board" id="board" aria-hidden="true">Je crée des sites sur mesure pour les commerçants, artisans et indépendants. Beaux, rapides, et ouverts même quand le <em>rideau est baissé.</em></p>
       <div class="hero-cta">
         <a class="btn magnet" href="#contact">Demander un devis gratuit <i class="arr"></i></a>
         <a class="link" href="#rue">Voir des exemples</a>
@@ -778,7 +780,7 @@
   <footer class="d-foot"><b data-brand>Votre commerce</b><span>Site d'exemple imaginé par Zven</span></footer>
 </div></template>
 
-<script src="main.js?v=27"></script>
-<script src="demos.js?v=27"></script>
+<script src="main.js?v=30"></script>
+<script src="demos.js?v=30"></script>
 </body>
 </html>
