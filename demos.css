@@ -39,8 +39,11 @@ html.locked{overflow:hidden}
 .d-mono{display:block;font:500 .78em/1.2 var(--mono);text-transform:uppercase;letter-spacing:.05em}
 .d-top{display:flex;justify-content:space-between;gap:2em;padding:.95em 3em;font:500 .74em/1 var(--mono);text-transform:uppercase;letter-spacing:.04em}
 .d [data-open] b{font-weight:inherit}
-.d-led{display:inline-block;flex:none;width:.7em;height:.7em;border-radius:50%;background:#5BE08A;margin-right:.7em;animation:led 2s infinite}
-.d-led.off{background:#FF5A4A;animation:none}
+.d-led{position:relative;display:inline-block;flex:none;width:.7em;height:.7em;border-radius:50%;background:#5BE08A;margin-right:.7em}
+/* le halo grossit et s'efface (transform et opacity : Safari n'a rien à redessiner) */
+.d-led::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:ledring 2s infinite}
+@keyframes ledring{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.3);opacity:0}}
+.d-led.off{background:#FF5A4A}.d-led.off::after{display:none}
 .d-state{display:inline-flex;align-items:center;font:500 .8em/1 var(--mono);text-transform:uppercase}
 .d-nav{display:flex;align-items:center;gap:2.2em;padding:1.6em 3em}
 .d-nav nav{display:flex;gap:2.2em;margin-left:auto;font:500 .8em/1 var(--mono);text-transform:uppercase}
@@ -512,5 +515,5 @@ html.locked{overflow:hidden}
   .au-contact .d-map{min-height:16em}
 }
 @media (prefers-reduced-motion:reduce){
-  .d-marq span,.bs-plate,.d-led,.bk-badge,.au-burst,.bs-board li,.d-done,.d-map.in .d-pin{animation:none}
+  .d-marq span,.bs-plate,.d-led::after,.bk-badge,.au-burst,.bs-board li,.d-done,.d-map.in .d-pin{animation:none}
 }

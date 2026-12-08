@@ -231,8 +231,11 @@ const bands = $$('.band-track').map(el => {
   const items = el.dataset.items.split('|');
   const unit = items.map(t => `<span>${t}</span>`).join('');
   el.innerHTML = unit.repeat(8);
-  return { el, dir: +el.dataset.dir, x: 0, unitW: 0, n: items.length };
+  return { el, dir: +el.dataset.dir, x: 0, unitW: 0, n: items.length, seen: true };
 });
+// un bandeau hors de l'écran ne bouge pas : Safari n'a rien à recomposer pendant qu'on défile ailleurs
+const bandIO = new IntersectionObserver(es => es.forEach(e => { bands.find(b => b.el === e.target).seen = e.isIntersecting; }));
+bands.forEach(b => bandIO.observe(b.el));
 function measureBands() {
   bands.forEach(b => {
     const kids = b.el.children; let w = 0;
@@ -661,11 +664,12 @@ $('#foot').addEventListener('pointerleave', () => { wordX = null; });
 new IntersectionObserver(es => es.forEach(e => wordSeen = e.isIntersecting)).observe(word);
 function updateWord(t) {
   if (!wordSeen) return;
-  const W = innerWidth;
+  const W = innerWidth, near = wordX !== null && FINE;
+  const mids = near ? letters.map(l => { const r = l.getBoundingClientRect(); return r.left + r.width / 2; }) : null;
   letters.forEach((l, i) => {
     let v;
-    if (wordX !== null && FINE) {
-      const r = l.getBoundingClientRect(), d = Math.abs(wordX - (r.left + r.width / 2)) / W;
+    if (near) {
+      const d = Math.abs(wordX - mids[i]) / W;
       v = 62 + 63 * Math.pow(clamp(1 - d * 2.4), 1.6);
     } else v = 92 + 30 * Math.sin(t / 900 - i * .9);
     const cur = parseFloat(l.style.getPropertyValue('--w')) || 90;
@@ -713,14 +717,23 @@ function layoutAll() {
   layoutStreet(); measureBands(); fitTitles(); fitWord(); inputs.forEach(sizeInput);
   updateStreet(); curX = tgtX;
 }
-let lastY = scrollY, vel = 0, lastT = performance.now(), rz;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { buildPoster(); layoutAll(); fitSign(); fitYouTitle(); if (!demo.hidden) fitDemo(); }, 120); });
+let lastY = scrollY, vel = 0, lastT = performance.now(), rz, lastW = innerWidth;
+addEventListener('resize', () => {
+  // Sur iPhone, Safari déclenche « resize » chaque fois que ses barres se replient en plein défilement :
+  // tout remesurer à ce moment-là fige la page et fait sauter la rue. Seule une vraie largeur nouvelle compte.
+  if (!FINE && innerWidth === lastW) return;
+  lastW = innerWidth;
+  clearTimeout(rz); rz = setTimeout(() => { buildPoster(); layoutAll(); fitSign(); fitYouTitle(); if (!demo.hidden) fitDemo(); }, 120); });
 addEventListener('load', () => { buildPoster(); layoutAll(); });
 
 function frame(now) {
   const dt = Math.min(.05, (now - lastT) / 1000); lastT = now;
   const y = scrollY, dy = y - lastY; lastY = y;
   vel += (dy - vel) * .18;
+
+  if (FINE) { cx += (mx - cx) * .22; cy += (my - cy) * .22; cursor.style.transform = `translate3d(${cx}px,${cy}px,0)`; }
+  // pendant qu'un site de boutique est ouvert par-dessus, la page derrière ne bouge plus
+  if (!demo.hidden) { requestAnimationFrame(frame); return; }
 
   if (dy) {
     if (y < innerHeight * 1.2) kick(clamp(dy * .0035, -.35, .35));
@@ -731,6 +744,7 @@ function frame(now) {
 
   // bandeaux
   bands.forEach(b => {
+    if (!b.seen) return;
     b.x += (70 + Math.abs(vel) * 9) * dt * (vel < -1 ? -1 : 1) * b.dir * -1;
     b.x = ((b.x % b.unitW) + b.unitW) % b.unitW;
     b.el.style.transform = `translate3d(${-b.x - b.unitW}px,0,0)`;
@@ -738,15 +752,14 @@ function frame(now) {
 
   // rue
   if (Math.abs(tgtX - curX) > .05) {
-    curX += (tgtX - curX) * (RM ? 1 : .14);
+    // la rue suit le défilement de près (même vitesse à 60 ou 120 images/s), pour ne pas donner l'impression de traîner
+    curX = Math.abs(tgtX - curX) < .5 || RM ? tgtX : curX + (tgtX - curX) * (1 - Math.exp(-dt * 24));
     track.style.transform = `translate3d(${curX}px,0,0)`;
     clouds.forEach((c, i) => c.style.transform = `translate3d(${curX * (.12 + i * .06)}px,0,0)`);
-    ground.style.setProperty('--gx', curX + 'px');
+    ground.style.setProperty('--gx', (((curX % 150) + 150) % 150) + 'px');
   }
 
   updateWord(now);
-
-  if (FINE) { cx += (mx - cx) * .22; cy += (my - cy) * .22; cursor.style.transform = `translate3d(${cx}px,${cy}px,0)`; }
   requestAnimationFrame(frame);
 }
 updateMani();

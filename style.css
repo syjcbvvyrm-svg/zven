@@ -176,7 +176,7 @@ svg{display:block}
 .cl1{top:16%;left:18%}.cl2{--h:clamp(16px,3vw,44px);top:30%;left:62%}.cl3{--h:clamp(20px,3.6vw,52px);top:9%;left:105%}
 [data-theme=night] .cloud{opacity:.1}
 .ground{position:absolute;z-index:1;left:0;right:0;bottom:0;height:var(--gh);background:var(--ground);border-top:3px solid var(--ink);transition:background .6s}
-.ground::after{content:"";position:absolute;left:0;right:0;top:66%;height:4px;background:repeating-linear-gradient(90deg,var(--fg) 0 70px,#0000 70px 150px);background-position-x:var(--gx,0px);opacity:.35}
+.ground::after{content:"";position:absolute;left:-150px;right:0;top:66%;height:4px;background:repeating-linear-gradient(90deg,var(--fg) 0 70px,#0000 70px 150px);opacity:.35;transform:translate3d(var(--gx,0px),0,0);will-change:transform}
 [data-theme=night] .ground{border-color:#000}
 .track{position:absolute;z-index:2;left:0;bottom:var(--gh);height:calc(100svh - var(--gh));width:max-content;display:flex;align-items:flex-end;gap:calc(var(--em)*5.5);padding:0 var(--pad);will-change:transform}
 .st-intro{flex:none;width:min(90vw,980px);align-self:center;padding-top:60px}
