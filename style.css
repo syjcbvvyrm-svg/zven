@@ -203,6 +203,19 @@ svg{display:block}
 [data-theme=night] .ground{border-color:#000}
 .track{position:absolute;z-index:2;left:0;bottom:var(--gh);height:calc(100svh - var(--gh));width:max-content;display:flex;align-items:flex-end;gap:calc(var(--em)*5.5);padding:0 var(--pad);will-change:transform}
 .st-intro{flex:none;width:min(90vw,980px);align-self:center;padding-top:60px}
+/* « vitrine » : le mot est exposé derrière une vitre, sous un store rayé, avec un reflet qui passe.
+   La nuit, la vitrine reste allumée. Tout est en em : la vitrine suit la taille du titre. */
+.vt-line{white-space:nowrap}
+/* le titre de la rue se règle aussi sur la hauteur de l'écran, pour que plaque, titre et texte tiennent au-dessus du trottoir */
+.st-intro .h2{font-size:clamp(52px,min(10vw,15.5svh),130px)}
+.vitrine{display:inline-block;position:relative;margin:.31em .06em 0 .05em;border:.05em solid var(--ink);border-bottom-width:.1em;background:var(--yellow);color:var(--ink);box-shadow:0 0 0 .03em #FFFDF6,0 0 0 .075em var(--ink);transition:box-shadow .6s,background .6s}
+.vitrine::before{content:"";position:absolute;z-index:2;left:-.17em;right:-.17em;bottom:calc(100% + .02em);height:.17em;border:.04em solid var(--ink);background:repeating-linear-gradient(90deg,var(--red) 0 .17em,#FFFDF6 0 .34em) border-box}
+.vitrine::after{content:"";position:absolute;z-index:2;left:-.17em;right:-.17em;top:-.03em;height:.1em;background:repeating-linear-gradient(90deg,var(--red) 0 .17em,#FFFDF6 0 .34em);-webkit-mask:radial-gradient(.085em at 50% 0,#000 97%,#0000) 0 0/.17em 100% repeat-x;mask:radial-gradient(.085em at 50% 0,#000 97%,#0000) 0 0/.17em 100% repeat-x;filter:drop-shadow(0 .025em 0 var(--ink))}
+.vitrine-in{display:block;position:relative;overflow:hidden;padding:.12em .13em .02em;background:linear-gradient(112deg,#0000 0 71%,#fff8 71% 78%,#0000 78% 82%,#fff8 82% 85%,#0000 85%)}
+.vitrine-in::after{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:26%;background:linear-gradient(90deg,#fff0,#fffc 40%,#fff0 41%,#fff0 60%,#fff9 61%,#fff0);transform:translateX(-180%) skewX(-20deg);animation:vitsheen 6s ease-in-out infinite}
+@keyframes vitsheen{0%,58%{transform:translateX(-180%) skewX(-20deg)}100%{transform:translateX(560%) skewX(-20deg)}}
+[data-theme=night] .vitrine{background:#FFD46B;box-shadow:0 0 0 .03em #FFFDF6,0 0 0 .075em #000,0 0 1.1em .12em rgba(255,212,107,.5)}
+@media (prefers-reduced-motion:reduce){.vitrine-in::after{animation:none}}
 .st-intro p{max-width:460px;margin-top:22px;font:450 clamp(18px,1.4vw,21px)/1.42 var(--text)}
 .st-hint{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font:500 12px var(--label);text-transform:uppercase}
 .st-hint .arr{width:34px;height:34px;animation:nudge 1.4s infinite var(--out)}
