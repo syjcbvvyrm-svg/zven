@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page introuvable — Zven</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0D22">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100svh;display:grid;place-items:center;background:#0B0D22;color:#F1EADB;font-family:"Archivo",system-ui,sans-serif;padding:24px;text-align:center;overflow:hidden}
+main{max-width:720px}
+.rig{position:relative;width:min(78vw,380px);margin:0 auto 40px;transform-origin:50% 0;animation:sw 4.5s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.rig svg{display:block;width:100%;height:70px;overflow:visible}
+.rig svg path{fill:none;stroke:#F1EADB;stroke-width:2.5}
+.nail{position:absolute;left:50%;top:-7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#F1EADB}
+.sign{background:#2438FF;border:4px solid #F1EADB;border-radius:14px;box-shadow:8px 8px 0 #000;padding:16px 12px 22px}
+.sign small{display:block;font:400 clamp(24px,7vw,36px)/1 "Yellowtail",cursive}
+.sign b{display:block;font:900 clamp(56px,18vw,92px)/.9 "Archivo";font-stretch:70%;text-transform:uppercase}
+.k{font:500 12px/1 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+h1{font:900 clamp(40px,9vw,88px)/.88 "Archivo";font-stretch:62%;text-transform:uppercase;margin:14px 0 18px}
+h1 em{font-style:normal;color:#FF4A6B}
+p{font-size:17px;font-weight:500;line-height:1.45}
+a{display:inline-block;margin-top:28px;background:#F1EADB;color:#0B0D22;text-decoration:none;font:700 16px/1 "Archivo";padding:17px 26px;border-radius:99px}
+a:hover{background:#FF4A6B}
+@media (prefers-reduced-motion:reduce){.rig{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="rig" aria-hidden="true"><i class="nail"></i><svg viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M150 0 L40 70 M150 0 L260 70"/></svg><div class="sign"><small>Désolé, c'est</small><b>Fermé</b></div></div>
+  <span class="k">Erreur 404</span>
+  <h1>Cette page n'existe pas. <em>Le site, si.</em></h1>
+  <p>L'adresse a changé ou n'a jamais existé. Le reste de la boutique est ouvert, comme toujours.</p>
+  <a href="/">Retour à l'accueil</a>
+</main>
+</body>
+</html>

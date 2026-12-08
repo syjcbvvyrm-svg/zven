@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="day" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zven — Votre boutique ferme à 19h. Votre site, jamais.</title>
+<meta name="description" content="Zven crée des sites web sur mesure pour les commerçants, artisans et indépendants. Devis gratuit, réponse sous 24 h.">
+<meta name="theme-color" content="#F1EADB">
+<!-- Site caché de Google tant que les mentions légales ne sont pas remplies.
+     À RETIRER (cette ligne « robots ») le jour où on ouvre le site au référencement. -->
+<meta name="robots" content="noindex">
+<!-- Aperçu quand le lien est partagé (SMS, WhatsApp, Instagram…).
+     À CHANGER si l'adresse du site n'est pas zvenweb.fr : les deux lignes og:url et og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zven">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Votre boutique ferme à 19 h. Votre site, jamais.">
+<meta property="og:description" content="Zven crée des sites web sur mesure pour les commerçants, artisans et indépendants. Devis gratuit, réponse sous 24 h.">
+<meta property="og:url" content="https://zvenweb.fr/">
+<meta property="og:image" content="https://zvenweb.fr/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Affiche Zven : Votre boutique ferme à 19 h. Votre site, jamais.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Polices chargées sans bloquer l'affichage : le rideau apparaît tout de suite et les attend -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap">
+<link id="fontCss" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Yellowtail&display=swap"></noscript>
+<style>html{background:#F1EADB}</style>
+<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="demos.css?v=20">
+<noscript><style>.shutter{display:none}html.loading{overflow:auto}</style></noscript>
+</head>
+<body>
+
+<!-- RIDEAU DE FER (chargement) -->
+<div class="shutter" id="shutter" aria-hidden="true">
+  <div class="shutter-in">
+    <span class="sh-mark">Zven<i></i></span>
+    <span class="sh-txt" id="shTxt">On lève le rideau…</span>
+  </div>
+  <i class="sh-handle"></i>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Zven, retour en haut">Zven<i></i></a>
+  <nav class="pills" aria-label="Navigation principale">
+    <a href="#rue">La rue</a>
+    <a href="#avant-apres">Avant / Après</a>
+    <a href="#formules">Formules</a>
+    <a href="#methode">Méthode</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <div class="nav-r">
+    <button class="mode" id="modeBtn" type="button" aria-label="Basculer entre le jour et la nuit"><i></i><span id="modeTxt">Jour</span></button>
+    <a class="btn btn-sm" href="#contact">Devis gratuit</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <a href="#rue"><small>01</small>La rue</a>
+  <a href="#avant-apres"><small>02</small>Avant / Après</a>
+  <a href="#formules"><small>03</small>Formules</a>
+  <a href="#methode"><small>04</small>Méthode</a>
+  <a href="#questions"><small>05</small>Questions</a>
+  <a href="#contact" class="menu-cta"><small>→</small>Devis gratuit</a>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <h1 class="poster" id="poster" aria-label="Votre boutique ferme à 19 h. Votre site, jamais.">
+    Votre boutique ferme à 19 h. Votre site, jamais.
+  </h1>
+
+  <!-- pancarte (déplacée dans l'affiche par le script) -->
+  <div class="rig" id="rig">
+    <i class="nail"></i>
+    <div class="swing" id="swing">
+      <svg class="strings" viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0 L13 28 M50 0 L87 28"/></svg>
+      <button class="sign" id="sign" type="button" aria-pressed="false" aria-label="Retourner la pancarte : passer du jour à la nuit" data-cursor="Retourner">
+        <span class="face f-on"><small>Entrez, c'est</small><b>Ouvert</b></span>
+        <span class="face f-off"><small>Désolé, c'est</small><b>Fermé</b></span>
+      </button>
+    </div>
+    <span class="rig-hint" aria-hidden="true">retournez-moi
+      <svg viewBox="0 0 60 40"><path d="M4 30 C 18 38, 40 34, 52 10 M52 10 l-9 3 M52 10 l2 10"/></svg>
+    </span>
+  </div>
+
+  <div class="hero-foot">
+    <div class="hero-txt">
+      <p>Je crée des sites sur mesure pour les commerçants, artisans et indépendants. Beaux, rapides, et ouverts même quand le rideau est baissé.</p>
+      <div class="hero-cta">
+        <a class="btn magnet" href="#contact">Demander un devis gratuit <i class="arr"></i></a>
+        <a class="link" href="#rue">Voir des exemples</a>
+      </div>
+    </div>
+    <div class="clock" aria-live="off">
+      <span class="clock-time"><i class="led"></i><b id="clockTime">--:--</b></span>
+      <span id="clockTxt">Votre boutique est ouverte. Votre site aussi, et il le restera cette nuit.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANDEAUX ============ -->
+<div class="bands" aria-hidden="true">
+  <div class="band band-a"><div class="band-track" data-dir="-1" data-items="Boulangeries|Salons de coiffure|Restaurants|Fleuristes|Boutiques|Artisans|Instituts|Cavistes|Garages|Épiceries"></div></div>
+  <div class="band band-b"><div class="band-track" data-dir="1" data-items="Devis gratuit|Réponse sous 24 h|Sans engagement|Sur mesure|Zéro jargon"></div></div>
+</div>
+
+<!-- ============ MANIFESTE ============ -->
+<section class="manifesto" id="manifeste">
+  <span class="kick">(01) — Le constat</span>
+  <p class="mani" id="mani">Avant de pousser votre porte <span class="chip c-red"><svg viewBox="0 0 24 24"><path d="M7 21V4h10v17M4 21h16M14 12.5h.01"/></svg></span>, vos clients vous cherchent sur leur téléphone <span class="chip c-blue"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M11 18h2"/></svg></span>. Pas de site ? Vous n'existez pas <span class="chip c-yellow"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM4 4l16 16"/></svg></span>. Un site daté ? C'est presque pire. Je règle ça.</p>
+  <div class="stk stk-burst" id="burst"><span>Zéro<br>modèle<br>tout fait</span></div>
+  <div class="stk stk-round"><span>Fait main</span></div>
+  <div class="stk stk-tape"><span>Sans jargon</span></div>
+</section>
+
+<!-- ============ LA RUE ============ -->
+<section class="street" id="rue">
+  <div class="street-stage" id="stage">
+    <div class="sky" aria-hidden="true">
+      <i class="sun"></i>
+      <i class="cloud cl1"></i><i class="cloud cl2"></i><i class="cloud cl3"></i>
+    </div>
+    <div class="ground" aria-hidden="true"></div>
+
+    <div class="track" id="track">
+
+      <div class="st-intro">
+        <span class="kick">(02) — La rue commerçante</span>
+        <h2 class="h2">Chaque commerce<br>a sa vitrine.</h2>
+        <p>Boulangerie, salon, fleuriste, bistrot : aucun ne se ressemble, leurs sites non plus. Voici quelques concepts, imaginés pour l'exemple. Cliquez sur une vitrine pour entrer voir le site en entier.</p>
+        <span class="st-hint">Faites défiler <i class="arr"></i></span>
+      </div>
+
+      <div class="prop lamp" aria-hidden="true"></div>
+
+      <!-- BOULANGERIE -->
+      <article class="shop s-bake">
+        <div class="etage"><i class="win lit"></i><i class="win"></i><i class="win lit"></i></div>
+        <div class="fascia"><span>Maison Lemoine</span></div>
+        <div class="awn"></div>
+        <div class="front">
+          <div class="vit" data-demo="bake" role="button" tabindex="0" aria-label="Voir le site complet de Maison Lemoine" data-cursor="Entrer">
+            <div class="mbar"><i></i><i></i><i></i><em>maison-lemoine.fr</em></div>
+            <div class="mini m-bake">
+              <div>
+                <small>Boulangerie · depuis 1987</small>
+                <strong>Le pain d'ici,<br>cuit ce matin.</strong>
+                <span class="mbtn">Nos horaires</span>
+              </div>
+              <i class="loaf"></i>
+            </div>
+          </div>
+          <div class="door"><i class="knob"></i><span class="dtag">Ouvert</span></div>
+        </div>
+        <div class="plinth"></div>
+        <p class="cap"><b>Maison Lemoine</b> Boulangerie <em>Concept</em></p>
+      </article>
+
+      <div class="prop bike" aria-hidden="true">
+        <svg viewBox="0 0 120 76"><circle cx="24" cy="52" r="20"/><circle cx="96" cy="52" r="20"/><path d="M24 52 L46 22 L84 22 L96 52 M46 22 L62 52 L84 22 M62 52 L24 52 M40 14 h14 M84 22 L80 10 h10"/></svg>
+      </div>
+
+      <!-- COIFFEUR -->
+      <article class="shop s-hair">
+        <div class="etage"><i class="win"></i><i class="win lit"></i><i class="win"></i></div>
+        <div class="fascia"><span>Atelier Nova</span></div>
+        <div class="awn"></div>
+        <div class="front">
+          <div class="vit" data-demo="hair" role="button" tabindex="0" aria-label="Voir le site complet de Atelier Nova" data-cursor="Entrer">
+            <div class="mbar"><i></i><i></i><i></i><em>atelier-nova.fr</em></div>
+            <div class="mini m-hair">
+              <strong>NOVA</strong>
+              <div class="m-hair-row"><span>Coupe</span><span>Couleur</span><span>Barbe</span></div>
+              <span class="mbtn">Réserver</span>
+            </div>
+          </div>
+          <div class="door"><i class="knob"></i><span class="dtag">Ouvert</span></div>
+        </div>
+        <div class="plinth"></div>
+        <p class="cap"><b>Atelier Nova</b> Salon de coiffure <em>Concept</em></p>
+      </article>
+
+      <div class="prop pots" aria-hidden="true"><i class="pot p1"></i><i class="pot p2"></i><i class="pot p3"></i></div>
+
+      <!-- FLEURISTE -->
+      <article class="shop s-flower">
+        <div class="etage"><i class="win lit"></i><i class="win lit"></i><i class="win"></i></div>
+        <div class="fascia"><span>pétale</span></div>
+        <div class="awn"></div>
+        <div class="front">
+          <div class="vit" data-demo="flower" role="button" tabindex="0" aria-label="Voir le site complet de Pétale" data-cursor="Entrer">
+            <div class="mbar"><i></i><i></i><i></i><em>petale-fleurs.fr</em></div>
+            <div class="mini m-flower">
+              <strong>Bouquets<br>du jour</strong>
+              <span class="mbtn">Commander</span>
+            </div>
+          </div>
+          <div class="door"><i class="knob"></i><span class="dtag">Ouvert</span></div>
+        </div>
+        <div class="plinth"></div>
+        <p class="cap"><b>Pétale</b> Fleuriste <em>Concept</em></p>
+      </article>
+
+      <div class="prop lamp" aria-hidden="true"></div>
+      <div class="prop ardoise" aria-hidden="true"><span>Plat du jour :<br>un site<br>tout neuf</span></div>
+
+      <!-- BISTROT -->
+      <article class="shop s-bistro">
+        <div class="etage"><i class="win"></i><i class="win lit"></i><i class="win lit"></i></div>
+        <div class="fascia"><span>Chez Simone</span></div>
+        <div class="awn"></div>
+        <div class="front">
+          <div class="vit" data-demo="bistro" role="button" tabindex="0" aria-label="Voir le site complet de Chez Simone" data-cursor="Entrer">
+            <div class="mbar"><i></i><i></i><i></i><em>chez-simone.fr</em></div>
+            <div class="mini m-bistro">
+              <div>
+                <small>Bistrot de quartier</small>
+                <strong>La table<br>d'à côté.</strong>
+                <span class="mbtn">Réserver</span>
+              </div>
+              <i class="plate"></i>
+            </div>
+          </div>
+          <div class="door"><i class="knob"></i><span class="dtag">Ouvert</span></div>
+        </div>
+        <div class="plinth"></div>
+        <p class="cap"><b>Chez Simone</b> Bistrot <em>Concept</em></p>
+      </article>
+
+      <!-- LA VÔTRE : se construit au nom du visiteur -->
+      <article class="shop s-you" id="you">
+        <div class="you-ui" id="youUi">
+          <label for="youName">Écrivez le nom de votre commerce</label>
+          <input id="youName" type="text" maxlength="34" placeholder="Boulangerie Martin" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">
+          <div class="you-trades" role="radiogroup" aria-label="Votre métier">
+            <button type="button" role="radio" aria-checked="false" data-t="boulangerie">Boulangerie</button>
+            <button type="button" role="radio" aria-checked="false" data-t="coiffure">Coiffure</button>
+            <button type="button" role="radio" aria-checked="false" data-t="fleuriste">Fleuriste</button>
+            <button type="button" role="radio" aria-checked="false" data-t="restaurant">Restaurant</button>
+            <button type="button" role="radio" aria-checked="false" data-t="autre">Autre</button>
+          </div>
+        </div>
+        <div class="etage"><i class="win lit"></i><i class="win"></i><i class="win lit"></i></div>
+        <div class="fascia"><span id="youSign">Votre enseigne ici</span></div>
+        <div class="awn"></div>
+        <div class="front">
+          <div class="vit" id="youVit">
+            <div class="mbar"><i></i><i></i><i></i><em id="youUrl">votre-commerce.fr</em></div>
+            <div class="mini m-you">
+              <div class="you-empty"><strong>?</strong><small>Votre site ici</small></div>
+              <div class="you-site"><small id="youKind"></small><strong id="youTitle"></strong><span class="mbtn" id="youBtn"></span></div>
+              <i class="you-pic"></i>
+            </div>
+          </div>
+          <div class="door"><i class="knob"></i><span class="dtag" id="youTag">Bientôt</span></div>
+        </div>
+        <div class="plinth"></div>
+        <p class="cap"><b id="youCapName">La vôtre</b> <span id="youCapKind">À inventer ensemble</span> <em id="youCapTag" hidden>Exemple à votre nom</em></p>
+        <button type="button" class="you-copy" id="youCopy" hidden>Copier le lien de cette vitrine</button>
+      </article>
+
+      <div class="st-outro">
+        <h2 class="h2">La prochaine,<br>c'est la vôtre.</h2>
+        <a class="btn magnet" href="#contact">Je réserve ma vitrine <i class="arr"></i></a>
+      </div>
+
+    </div>
+  </div>
+  <i class="street-floor" aria-hidden="true"></i>
+</section>
+
+<!-- ============ AVANT / APRÈS ============ -->
+<section class="sec sec-blue scallop" id="avant-apres">
+  <div class="sec-head">
+    <span class="kick">(03) — Déjà un site ?</span>
+    <h2 class="h2 split">Il a pris un coup de vieux&nbsp;?</h2>
+    <p class="sec-lead">Lent, daté, illisible sur téléphone… Je le reprends de zéro, et vous gardez votre adresse web. Faites glisser pour voir la différence.</p>
+  </div>
+
+  <div class="ba" id="ba" data-cursor="Glissez">
+    <!-- AVANT -->
+    <div class="ba-layer ba-before">
+      <div class="old">
+        <div class="old-marq"><span>*** Bienvenue sur le site officiel de la Fromagerie Bertrand !!! *** Nouveau : notre adresse e-mail *** Site optimisé pour Internet Explorer 6 ***</span></div>
+        <div class="old-body">
+          <div class="old-menu"><b>MENU</b><u>Accueil</u><u>Nos fromages</u><u>Livre d'or</u><u>Plan d'accès</u><u>Liens</u></div>
+          <div class="old-main">
+            <h3>BiEnVeNuE cHeZ BeRtRaNd !!!</h3>
+            <div class="old-cheese"></div>
+            <p>Site en construction. Revenez bientôt !</p>
+            <p class="old-count">Vous êtes le visiteur n° <b>000482</b></p>
+            <div class="old-hr"></div>
+            <p><small>Dernière mise à jour : 14/03/2009</small></p>
+          </div>
+        </div>
+      </div>
+      <span class="ba-tag t-before">Avant</span>
+    </div>
+    <!-- APRÈS -->
+    <div class="ba-layer ba-after">
+      <div class="neo">
+        <div class="neo-top"><b>Ouvert · ferme à 19 h 30</b><span>Retrait en boutique en 2 h</span><span>12, rue des Halles</span></div>
+        <div class="neo-nav"><b>Bertrand</b><span>Fromages</span><span>La cave</span><span>Plateaux</span><span>Nous trouver</span><i>Panier <em>2</em></i></div>
+        <div class="neo-main">
+          <i class="wheel"></i>
+          <div class="neo-badge"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#E9A820"/><circle cx="50" cy="50" r="48.4" fill="none" stroke="#1C3327" stroke-width="1.6"/><path id="bdg" d="M14 50a36 36 0 1 1 72 0a36 36 0 1 1-72 0" fill="none"/><text font-size="9.4" font-family="DM Mono,monospace" font-weight="500" letter-spacing="1.25" fill="#1C3327"><textPath href="#bdg">AFFINÉ SUR PLACE ✦ DEPUIS 1962 ✦</textPath></text><path d="M50 31l4.6 13.4L68 49l-13.4 4.6L50 67l-4.6-13.4L32 49l13.4-4.6z" fill="#1C3327"/></svg></div>
+          <div class="neo-txt">
+            <small>Fromager affineur · depuis 1962</small>
+            <strong>Affinés ici.<br>Coupés devant vous.</strong>
+            <p>Plus de 80 fromages fermiers, choisis chez les producteurs et affinés dans notre cave.</p>
+            <div class="neo-ctas"><span class="neo-btn">Commander en ligne</span><span class="neo-link">Visiter la cave →</span></div>
+          </div>
+        </div>
+        <div class="neo-cards">
+          <div class="neo-card"><i class="ch ch-comte"></i><div><b>Comté 24 mois</b><span>Jura</span></div><em>3,90 €</em></div>
+          <div class="neo-card"><i class="ch ch-cam"></i><div><b>Camembert</b><span>Normandie</span></div><em>5,90 €</em></div>
+          <div class="neo-card"><i class="ch ch-chev"></i><div><b>Chèvre cendré</b><span>Touraine</span></div><em>6,50 €</em></div>
+          <div class="neo-card dark"><i class="ch ch-plat"></i><div><b>Plateau du moment</b><span>4 fromages · 4 pers.</span></div><em>29 €</em></div>
+        </div>
+        <div class="neo-marq"><span><b>Comté 24 mois</b><b>Camembert de Normandie</b><b>Chèvre cendré</b><b>Brie de Meaux</b><b>Tomme de brebis</b><b>Beaufort d'alpage</b><b>Comté 24 mois</b><b>Camembert de Normandie</b><b>Chèvre cendré</b><b>Brie de Meaux</b><b>Tomme de brebis</b><b>Beaufort d'alpage</b></span></div>
+      </div>
+      <span class="ba-tag t-after">Après</span>
+    </div>
+    <div class="ba-handle" aria-hidden="true"><i></i></div>
+    <input class="ba-range" id="baRange" type="range" min="2" max="98" value="40" aria-label="Comparer avant et après">
+  </div>
+  <p class="ba-note">Exemple fictif, réalisé pour la démonstration.</p>
+</section>
+
+<!-- ============ FORMULES / TICKET ============ -->
+<section class="sec receipt-sec" id="formules">
+  <div class="rc-left">
+    <span class="kick">(04) — Les formules</span>
+    <h2 class="h2 split">Tout est sur le ticket.</h2>
+    <p class="sec-lead">Trois formules, aucune ligne cachée. Choisissez la vôtre, le ticket s'imprime.</p>
+    <div class="rc-switch" role="radiogroup" aria-label="Choisir une formule">
+      <button type="button" role="radio" aria-checked="true" data-f="vitrine"><b>La vitrine</b><span>Une page qui dit l'essentiel</span></button>
+      <button type="button" role="radio" aria-checked="false" data-f="boutique"><b>La boutique</b><span>Un site complet, jusqu'à 5 pages</span></button>
+      <button type="button" role="radio" aria-checked="false" data-f="neuf"><b>Le coup de neuf</b><span>Votre site actuel, refait à neuf</span></button>
+    </div>
+  </div>
+  <div class="rc-right">
+    <div class="printer">
+      <div class="slot"></div>
+      <div class="feed">
+        <div class="paper" id="paper" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÉTHODE / TICKETS ============ -->
+<section class="sec sec-yellow scallop" id="methode">
+  <div class="sec-head">
+    <span class="kick">(05) — La méthode</span>
+    <h2 class="h2 split">Prenez un ticket.</h2>
+    <p class="sec-lead">Quatre étapes, et c'est votre tour.</p>
+  </div>
+  <div class="tickets">
+    <article class="tk" style="--i:0;--r:-2deg">
+      <div class="tk-num"><small>N°</small>01</div>
+      <div class="tk-body"><h3>On discute</h3><p>Un appel ou quelques e-mails, comme vous préférez. Vous me parlez de votre commerce et de vos clients. C'est gratuit, et ça n'engage à rien.</p></div>
+    </article>
+    <article class="tk" style="--i:1;--r:1.5deg">
+      <div class="tk-num"><small>N°</small>02</div>
+      <div class="tk-body"><h3>Je dessine</h3><p>Je vous montre une maquette de votre futur site. On ajuste ensemble jusqu'à ce qu'il vous ressemble.</p></div>
+    </article>
+    <article class="tk" style="--i:2;--r:-1deg">
+      <div class="tk-num"><small>N°</small>03</div>
+      <div class="tk-body"><h3>Je fabrique</h3><p>Je monte le site, j'intègre vos textes et vos photos, je le rends rapide et visible sur Google.</p></div>
+    </article>
+    <article class="tk" style="--i:3;--r:2deg">
+      <div class="tk-num"><small>N°</small>04</div>
+      <div class="tk-body"><h3>On ouvre</h3><p>Votre site est en ligne, à votre adresse. Je reste joignable pour les changements d'horaires, de carte ou de photos.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section class="sec faq-sec" id="questions">
+  <div class="sec-head">
+    <span class="kick">(06) — Au comptoir</span>
+    <h2 class="h2 split">On me demande souvent…</h2>
+  </div>
+  <div class="faq" id="faq">
+    <div class="q"><button type="button" aria-expanded="false"><span>Combien ça coûte ?</span><i></i></button>
+      <div class="a"><div><p id="faqPrix" hidden></p><p>Ça dépend du nombre de pages et de ce que le site doit faire (réservation, catalogue…). Après un premier échange, vous recevez un devis clair, ligne par ligne. Pas de surprise ensuite.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Comment je paie ?</span><i></i></button>
+      <div class="a"><div><p>Par virement bancaire, sur facture. Le montant est écrit sur le devis avant de commencer.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Le site m'appartient ?</span><i></i></button>
+      <div class="a"><div><p>Oui. Une fois payé, il est à vous, pas loué. Vous restez libre d'en faire ce que vous voulez, avec ou sans moi.</p></div></div></div>
+    <div class="q q-forfait"><button type="button" aria-expanded="false"><span>Que couvrent les <span data-forfait>19 €</span> par mois ?</span><i></i></button>
+      <div class="a"><div><p>L'hébergement, le nom de domaine et les petites modifications : un horaire, un prix, une photo, un texte, ou un souci à régler. Les trois premiers mois, ces modifications sont déjà offertes par la garantie. Refaire le site en entier, c'est un autre devis. Ce forfait est en option.</p></div></div></div>
+    <div class="q q-forfait"><button type="button" aria-expanded="false"><span>Et si j'arrête le forfait ?</span><i></i></button>
+      <div class="a"><div><p>Le site reste à vous. Je vous remets ses fichiers et son adresse, et vous l'hébergez où vous voulez. Passé les trois mois de garantie, une modification se fait sur devis, avec moi ou avec quelqu'un d'autre.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Il y a une garantie ?</span><i></i></button>
+      <div class="a"><div><p>Oui, trois mois. Pendant les trois premiers mois, les petites modifications et les réparations sont gratuites, avec ou sans forfait. Refaire le site en entier reste un autre devis.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>En combien de temps ?</span><i></i></button>
+      <div class="a"><div><p>Pour une vitrine, comptez deux à trois semaines entre notre premier échange et la mise en ligne. Le plus long, c'est souvent de rassembler vos textes et vos photos.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Je n'y connais rien, c'est grave ?</span><i></i></button>
+      <div class="a"><div><p>Non. Toute la technique, c'est pour moi. Vous me parlez de votre commerce comme à un client, et je vous explique le reste avec des mots normaux.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Je n'ai pas de belles photos…</span><i></i></button>
+      <div class="a"><div><p>On peut partir de photos prises au téléphone, que je retravaille. On en parle au premier échange, il y a toujours une solution.</p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>Et si mes horaires changent ?</span><i></i></button>
+      <div class="a"><div><p>Vous m'envoyez un message et je mets le site à jour. C'est gratuit les trois premiers mois.<span class="q-forfait"> Ensuite, c'est compris dans le forfait à <span data-forfait>19 €</span> par mois ; sans forfait, c'est sur devis.</span></p></div></div></div>
+    <div class="q"><button type="button" aria-expanded="false"><span>On me trouvera sur Google ?</span><i></i></button>
+      <div class="a"><div><p>Le site est construit pour ça : structure propre, textes adaptés à votre ville et à votre métier, chargement rapide. Je m'occupe aussi de votre fiche Google, essentielle pour un commerce de proximité.</p></div></div></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec sec-red scallop contact" id="contact">
+  <span class="kick">(07) — Contact</span>
+  <h2 class="fit hot-title" id="contactTitle" aria-label="On en parle ?"><span>On en parle&nbsp;?</span></h2>
+
+  <div class="contact-grid">
+    <form class="madlib" id="form" novalidate>
+      <p>
+        Bonjour, je m'appelle
+        <input name="nom" type="text" placeholder="votre nom" aria-label="Votre nom" autocomplete="name" required>.
+        Je tiens
+        <input name="commerce" type="text" placeholder="le nom de votre commerce" aria-label="Nom de votre commerce" autocomplete="organization">
+        et j'aimerais
+        <button type="button" class="cycle" id="cycle" aria-label="Changer de projet" data-cursor="Changer"><span>créer mon premier site</span><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg></button>.
+        Répondez-moi à
+        <input name="email" type="email" placeholder="votre e-mail" aria-label="Votre e-mail" autocomplete="email" required>.
+      </p>
+      <textarea name="message" rows="2" placeholder="Un mot de plus ? (facultatif)" aria-label="Votre message"></textarea>
+      <div class="send-row">
+        <button class="send magnet" type="submit"><span>Envoyer</span><i class="arr"></i></button>
+        <p class="form-note" id="formNote">Réponse sous 24 h. Vos informations servent uniquement à vous répondre.</p>
+      </div>
+    </form>
+    <div class="form-ok" id="formOk" role="status" hidden>
+      <b>Merci !</b>
+      <p>Votre demande est prête à partir. Je vous réponds très vite.</p>
+    </div>
+
+    <aside class="contact-side">
+      <span class="kick">Ou directement</span>
+      <button type="button" class="mail" id="mailBtn" data-cursor="Copier"><span id="mailText">zvenweb@gmail.com</span></button>
+      <ul>
+        <li>Devis gratuit, sans engagement</li>
+        <li>Un seul interlocuteur, du début à la fin</li>
+        <li>Réponse sous 24 h</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="foot">
+  <div class="foot-top">
+    <span>Ouvert 24 h / 24 — 7 j / 7</span>
+    <button type="button" id="closeShop" class="link">Baisser le rideau</button>
+    <a class="link" href="#top">Retour en haut ↑</a>
+  </div>
+  <div class="word" id="word" aria-hidden="true"><span>Z</span><span>V</span><span>E</span><span>N</span></div>
+  <div class="foot-bot">
+    <span>© <span id="year"></span> Zven — Sites web pour commerçants</span>
+    <a class="foot-legal" href="mentions-legales.html">Mentions légales</a>
+    <span>Dessiné et fabriqué à la main</span>
+  </div>
+</footer>
+
+
+<!-- ============ MAQUETTES COMPLÈTES (ouvertes depuis les vitrines) ============ -->
+<div class="demo" id="demo" role="dialog" aria-modal="true" aria-label="Aperçu du site complet" hidden>
+  <div class="demo-frame">
+    <div class="demo-bar">
+      <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="demo-url" id="demoUrl"></span>
+      <span class="demo-tag" id="demoTag">Concept fictif</span>
+      <button type="button" class="demo-close" id="demoClose">Fermer ✕</button>
+    </div>
+    <div class="demo-scroll" id="demoScroll"><div class="demo-page" id="demoPage"></div></div>
+  </div>
+  <a class="btn demo-cta" href="#contact" id="demoCta"><span>Je veux le même pour mon commerce</span> <i class="arr"></i></a>
+</div>
+
+<template id="demo-bake"><div class="d d-bake" data-key="bake">
+  <div class="d-top"><span data-open><i class="d-led"></i><b>Ouvert aujourd'hui · 6 h 30 – 19 h 30</b></span><span>12, place du Marché</span></div>
+  <header class="d-nav"><b class="d-logo" data-brand>Maison Lemoine</b><nav><span data-go="four">La fournée</span><span data-go="pains">Nos pains</span><span data-go="maison">La maison</span><span data-go="infos">Horaires</span></nav><span class="d-btn" data-go="resa">Commander</span></header>
+  <section class="bk-hero">
+    <div class="bk-txt">
+      <span class="d-mono">Boulangerie artisanale · levain naturel</span>
+      <h3>Le pain d'ici,<br>cuit ce matin.</h3>
+      <p>Des farines de la région, un levain qu'on nourrit tous les jours et un four qui s'allume à 4 h. Passez nous voir, c'est encore chaud.</p>
+      <div class="d-row"><span class="d-btn big" data-go="four">Voir la fournée du jour</span><span class="d-link" data-go="infos">Nous trouver →</span></div>
+    </div>
+    <i class="bk-loaf"></i>
+    <div class="bk-badge">Fait<br>maison</div>
+  </section>
+  <section class="bk-four" data-sec="four">
+    <div class="bk-four-h"><h4 data-rv>Sorti du four</h4><span class="d-mono" data-clock>En direct du fournil</span></div>
+    <ul data-four>
+      <li data-t="390" data-rv><time>6 h 30</time><b>Baguette de tradition</b><i></i><em>1,30 €</em><s></s></li>
+      <li data-t="420" data-rv><time>7 h 00</time><b>Croissant pur beurre</b><i></i><em>1,20 €</em><s></s></li>
+      <li data-t="495" data-rv><time>8 h 15</time><b>Pain de campagne au levain</b><i></i><em>4,80 €</em><s></s></li>
+      <li data-t="660" data-rv><time>11 h 00</time><b>Fournée de midi</b><i></i><em>1,30 €</em><s></s></li>
+      <li data-t="990" data-rv><time>16 h 30</time><b>Baguettes du soir</b><i></i><em>1,30 €</em><s></s></li>
+    </ul>
+    <i class="bk-crois"></i>
+  </section>
+  <section class="bk-pains" data-sec="pains">
+    <div class="bk-pains-h">
+      <h4 data-rv>Tout est fait ici.</h4>
+      <div class="d-tabs" data-tabs><button type="button" class="on" data-v="">Tout</button><button type="button" data-v="pain">Pains</button><button type="button" data-v="vien">Viennoiseries</button><button type="button" data-v="pat">Pâtisseries</button></div>
+    </div>
+    <div class="bk-grid" data-tabbed>
+      <article data-c="pain" data-rv><i class="bk-i1"></i><b>Campagne au levain</b><span>24 h de fermentation</span><em>4,80 €</em></article>
+      <article data-c="pain" data-rv><i class="bk-i2"></i><b>Baguette de tradition</b><span>Croûte fine, mie alvéolée</span><em>1,30 €</em></article>
+      <article data-c="vien" data-rv><i class="bk-i3"></i><b>Croissant pur beurre</b><span>Feuilleté la veille, cuit le matin</span><em>1,20 €</em></article>
+      <article data-c="pat" data-rv><i class="bk-i4"></i><b>Pâtisseries du jour</b><span>Éclairs, tartelettes, mille-feuille</span><em>dès 3,20 €</em></article>
+    </div>
+  </section>
+  <section class="bk-maison" data-sec="maison">
+    <i class="bk-fournil" data-rv></i>
+    <div data-rv>
+      <span class="d-mono">La maison</span>
+      <h4>Debout à 4 h,<br>pour vous.</h4>
+      <p>Ici, rien n'arrive surgelé. On pétrit, on façonne et on cuit sur place, tous les jours.</p>
+      <ul class="bk-chiffres"><li><b>4 h</b><span>le four s'allume</span></li><li><b>24 h</b><span>de fermentation</span></li><li><b>40 km</b><span>nos farines, pas plus loin</span></li></ul>
+    </div>
+  </section>
+  <section class="bk-resa" data-sec="resa">
+    <div data-rv><span class="d-mono">Réserver en ligne</span><h4>Votre pain<br>vous attend.</h4><p>Choisissez ce soir, récupérez demain à l'ouverture. Vous payez sur place.</p></div>
+    <div class="d-cart" data-cart="Votre commande sera prête demain à l'ouverture." data-rv>
+      <ul>
+        <li data-p="1.3"><b>Baguette de tradition</b><em>1,30 €</em><span class="d-qty"><button type="button" data-q="-1" aria-label="Une de moins">−</button><output>0</output><button type="button" data-q="1" aria-label="Une de plus">+</button></span></li>
+        <li data-p="4.8"><b>Campagne au levain</b><em>4,80 €</em><span class="d-qty"><button type="button" data-q="-1" aria-label="Un de moins">−</button><output>0</output><button type="button" data-q="1" aria-label="Un de plus">+</button></span></li>
+        <li data-p="1.2"><b>Croissant pur beurre</b><em>1,20 €</em><span class="d-qty"><button type="button" data-q="-1" aria-label="Un de moins">−</button><output>0</output><button type="button" data-q="1" aria-label="Un de plus">+</button></span></li>
+        <li data-p="3.9"><b>Tartelette citron</b><em>3,90 €</em><span class="d-qty"><button type="button" data-q="-1" aria-label="Une de moins">−</button><output>0</output><button type="button" data-q="1" aria-label="Une de plus">+</button></span></li>
+      </ul>
+      <div class="d-cart-end"><span class="d-mono">Total</span><b data-total>0,00 €</b><button type="button" class="d-btn big" data-ok disabled>Réserver pour demain</button></div>
+      <div class="d-done" hidden><i class="d-check"></i><b>C'est noté !</b><p data-sum></p><small>Démonstration : aucune commande n'a été passée.</small><button type="button" class="d-link" data-again>Recommencer</button></div>
+    </div>
+  </section>
+  <section class="bk-info" data-sec="infos">
+    <div data-rv><span class="d-mono">Horaires</span><dl data-hours><dt data-d="2 3 4 5 6">Mardi – samedi</dt><dd>6 h 30 – 19 h 30</dd><dt data-d="0">Dimanche</dt><dd>7 h – 13 h</dd><dt data-d="1">Lundi</dt><dd>Fermé</dd></dl></div>
+    <div data-rv><span class="d-mono">Adresse</span><p class="bk-big">12, place du Marché</p><div class="d-row"><span class="d-btn">Itinéraire</span><span class="d-link">Appeler</span></div></div>
+    <div class="d-map" data-rv><i class="d-pin"></i></div>
+  </section>
+  <footer class="d-foot"><b data-brand>Maison Lemoine</b><span>Site d'exemple imaginé par Zven</span></footer>
+</div></template>
+
+<template id="demo-hair"><div class="d d-hair" data-key="hair">
+  <header class="d-nav"><b class="d-logo" data-brand>Atelier Nova</b><nav><span data-go="carte">La carte</span><span data-go="real">Réalisations</span><span data-go="equipe">L'équipe</span></nav><span class="d-btn" data-go="rdv">Réserver</span></header>
+  <section class="hr-hero">
+    <h3 data-brand data-fit="26">NOVA</h3>
+    <p>Coupe, couleur, barbe.<br>Sur rendez-vous, du mardi au samedi.</p>
+    <div class="d-row"><span class="d-btn big" data-go="rdv">Prendre rendez-vous</span><span class="d-state" data-open><i class="d-led"></i><b>Ouvert</b></span></div>
+  </section>
+  <div class="d-marq"><span>Coupe ✦ Couleur ✦ Barbe ✦ Soin ✦ Brushing ✦ Coupe ✦ Couleur ✦ Barbe ✦ Soin ✦ Brushing ✦ Coupe ✦ Couleur ✦ Barbe ✦ Soin ✦ Brushing ✦ Coupe ✦ Couleur ✦ Barbe ✦ Soin ✦ Brushing ✦&nbsp;</span></div>
+  <section class="hr-carte" data-sec="carte">
+    <div data-rv><span class="d-mono">La carte</span><h4>Des prix clairs,<br>affichés.</h4><p class="hr-hint">Touchez une prestation pour la réserver.</p></div>
+    <ul>
+      <li data-pick="Coupe femme" data-rv><b>Coupe femme</b><i></i><small>45 min</small><em>45 €</em></li>
+      <li data-pick="Coupe homme" data-rv><b>Coupe homme</b><i></i><small>30 min</small><em>28 €</em></li>
+      <li data-pick="Couleur" data-rv><b>Couleur</b><i></i><small>1 h 30</small><em>dès 60 €</em></li>
+      <li data-pick="Taille de barbe" data-rv><b>Taille de barbe</b><i></i><small>20 min</small><em>18 €</em></li>
+      <li data-pick="Soin profond" data-rv><b>Soin profond</b><i></i><small>30 min</small><em>25 €</em></li>
+    </ul>
+  </section>
+  <section class="hr-real" data-sec="real">
+    <div class="hr-real-h"><div data-rv><span class="d-mono">Réalisations</span><h4>Sorties du salon.</h4></div><span class="d-mono hr-drag">Glissez →</span></div>
+    <div class="hr-strip" data-drag>
+      <figure><i class="hr-r1"></i><figcaption><b>01</b>Carré plongeant, reflets framboise</figcaption></figure>
+      <figure><i class="hr-r2"></i><figcaption><b>02</b>Dégradé net, barbe sculptée</figcaption></figure>
+      <figure><i class="hr-r3"></i><figcaption><b>03</b>Balayage cuivré</figcaption></figure>
+      <figure><i class="hr-r4"></i><figcaption><b>04</b>Le salon, rue du Passage</figcaption></figure>
+    </div>
+  </section>
+  <section class="hr-book" data-sec="rdv">
+    <div class="hr-book-h" data-rv><span class="d-mono">Réserver</span><h4>Trois clics,<br>c'est pris.</h4><p>Confirmation par SMS, rappel la veille. Annulation gratuite jusqu'à 24 h avant.</p></div>
+    <div class="d-rz" data-rz data-fmt="{a}, {day} à {time}" data-times="9 h 30|11 h 00|14 h 30|16 h 00|17 h 15|18 h 00" data-rv>
+      <div class="d-rz-step"><span class="d-mono">1 · La prestation</span><div class="d-chips" data-g="a"><button type="button">Coupe femme</button><button type="button">Coupe homme</button><button type="button">Couleur</button><button type="button">Taille de barbe</button><button type="button">Soin profond</button></div></div>
+      <div class="d-rz-step"><span class="d-mono">2 · Le jour</span><div class="d-chips" data-g="day"></div></div>
+      <div class="d-rz-step"><span class="d-mono">3 · L'heure</span><div class="d-chips" data-g="time"></div></div>
+      <div class="d-rz-end"><p data-sum>Choisissez une prestation, un jour et une heure.</p><button type="button" class="d-btn big" data-ok disabled>Confirmer</button></div>
+      <div class="d-done" hidden><i class="d-check"></i><b>C'est réservé.</b><p data-sum2></p><small>Démonstration : aucun rendez-vous n'a été pris.</small><button type="button" class="d-link" data-again>Recommencer</button></div>
+    </div>
+  </section>
+  <section class="hr-team" data-sec="equipe">
+    <span class="d-mono">L'équipe</span>
+    <article data-rv><b>Léa</b><span>Coupe &amp; couleur</span></article>
+    <article data-rv><b>Sam</b><span>Barbier</span></article>
+    <article data-rv><b>Inès</b><span>Coloriste</span></article>
+  </section>
+  <section class="hr-infos">
+    <div data-rv><span class="d-mono">Adresse</span><b>5, rue du Passage</b></div>
+    <div data-rv><span class="d-mono">Horaires</span><b>Mardi – samedi<br>9 h 30 – 19 h</b></div>
+    <div data-rv><span class="d-mono">Téléphone</span><b>Appeler le salon →</b></div>
+  </section>
+  <footer class="d-foot"><b data-brand>Atelier Nova</b><span>Site d'exemple imaginé par Zven</span></footer>
+</div></template>
+
+<template id="demo-flower"><div class="d d-flower" data-key="flower">
+  <div class="d-top"><span data-deliv>Livré aujourd'hui pour toute commande passée avant 15 h</span></div>
+  <header class="d-nav"><b class="d-logo" data-brand>pétale</b><nav><span data-go="compo">Composer</span><span data-go="shop">Bouquets</span><span data-go="abo">Abonnement</span></nav><span class="d-btn" data-basket>Panier · <b>0</b></span></header>
+  <section class="fl-hero">
+    <div class="fl-txt">
+      <span class="d-mono">Fleuriste · fleurs de saison</span>
+      <h3>Bouquets du jour, faits ce matin.</h3>
+      <p>Des fleurs de saison, composées à la main chaque matin et livrées dans la journée.</p>
+      <span class="d-btn big" data-go="compo">Composer un bouquet</span>
+    </div>
+    <i class="fl-pic"></i>
+  </section>
+  <section class="fl-compo" data-sec="compo" data-compo data-mood="tendre">
+    <div class="fl-stage" data-rv><i class="fl-m fl-m1 on"></i><i class="fl-m fl-m2"></i><i class="fl-m fl-m3"></i><span class="fl-card" hidden></span><em class="fl-tag" data-price>45 €</em></div>
+    <div class="fl-opts" data-rv>
+      <span class="d-mono">Sur mesure</span>
+      <h4>Composez le vôtre.</h4>
+      <div class="fl-opt"><span class="d-mono">L'humeur</span><div class="d-chips" data-g="mood"><button type="button" class="on" data-v="tendre">Tendre</button><button type="button" data-v="lumineux">Lumineux</button><button type="button" data-v="flamboyant">Flamboyant</button></div></div>
+      <div class="fl-opt"><span class="d-mono">La taille</span><div class="d-chips" data-g="size"><button type="button" data-v="25">Le petit</button><button type="button" class="on" data-v="45">Le généreux</button><button type="button" data-v="70">Le spectaculaire</button></div></div>
+      <div class="fl-opt"><label class="d-mono" for="flMot">Un mot avec ?</label><input id="flMot" type="text" maxlength="36" placeholder="Joyeux anniversaire Mamie" autocomplete="off"></div>
+      <button type="button" class="d-btn big" data-add>Ajouter au panier · <b data-price>45 €</b></button>
+    </div>
+  </section>
+  <section class="fl-shop" data-sec="shop">
+    <h4 data-rv>Ou prêts à offrir.</h4>
+    <div class="fl-cards">
+      <article data-rv><i class="fl-c1"></i><b>Le petit</b><em>25 €</em><span>Pour dire merci</span><button type="button" class="fl-plus" data-addp="25" aria-label="Ajouter Le petit au panier">+</button></article>
+      <article data-rv><i class="fl-c2"></i><b>Le généreux</b><em>45 €</em><span>Pour marquer le coup</span><button type="button" class="fl-plus" data-addp="45" aria-label="Ajouter Le généreux au panier">+</button></article>
+      <article data-rv><i class="fl-c3"></i><b>Le spectaculaire</b><em>70 €</em><span>Pour se faire pardonner</span><button type="button" class="fl-plus" data-addp="70" aria-label="Ajouter Le spectaculaire au panier">+</button></article>
+    </div>
+  </section>
+  <section class="fl-abo" data-sec="abo">
+    <div data-rv><span class="d-mono">L'abonnement</span><h4>Des fleurs fraîches, sans y penser.</h4><p>Un bouquet de saison déposé chez vous ou au bureau. Vous arrêtez quand vous voulez.</p></div>
+    <div class="fl-abo-box" data-abo data-rv>
+      <div class="d-chips" data-g="freq"><button type="button" class="on" data-v="26" data-l="le bouquet, chaque semaine">Chaque semaine</button><button type="button" data-v="29" data-l="le bouquet, tous les 15 jours">Tous les 15 jours</button><button type="button" data-v="32" data-l="le bouquet, une fois par mois">Chaque mois</button></div>
+      <p class="fl-abo-p"><b data-abo-p>26 €</b><span data-abo-l>le bouquet, chaque semaine</span></p>
+      <span class="d-btn big">Je m'abonne</span>
+    </div>
+  </section>
+  <section class="fl-occ">
+    <ul>
+      <li data-rv><b>Mariages</b><span>Bouquet, boutonnières, arche</span><i>→</i></li>
+      <li data-rv><b>Deuil</b><span>Livraison le jour même</span><i>→</i></li>
+      <li data-rv><b>Entreprises</b><span>Accueil, vitrines, événements</span><i>→</i></li>
+    </ul>
+  </section>
+  <section class="fl-infos">
+    <div data-rv><span class="d-mono">La boutique</span><b>3, rue des Lilas</b><span class="d-state" data-open><i class="d-led"></i><b>Ouvert</b></span></div>
+    <div data-rv><span class="d-mono">Horaires</span><dl data-hours><dt data-d="2 3 4 5 6">Mardi – samedi</dt><dd>9 h – 19 h 30</dd><dt data-d="0">Dimanche</dt><dd>9 h – 13 h</dd><dt data-d="1">Lundi</dt><dd>Fermé</dd></dl></div>
+  </section>
+  <section class="fl-strip"><span>Commandé avant 15 h</span><span>→</span><span>livré ce soir</span></section>
+  <footer class="d-foot"><b data-brand>pétale</b><span>Site d'exemple imaginé par Zven</span></footer>
+</div></template>
+
+<template id="demo-bistro"><div class="d d-bistro" data-key="bistro">
+  <header class="d-nav"><b class="d-logo" data-brand>Chez Simone</b><nav><span data-go="ardoise">L'ardoise</span><span data-go="salle">La salle</span><span data-go="infos">Nous trouver</span></nav><span class="d-btn" data-go="resa">Réserver</span></header>
+  <section class="bs-hero">
+    <div>
+      <span class="d-mono">Bistrot de quartier · cuisine maison</span>
+      <h3>La table<br>d'à côté.</h3>
+      <p>Une ardoise qui change tous les jours, des produits du marché, et toujours une place au comptoir.</p>
+      <div class="d-row"><span class="d-btn big" data-go="resa">Réserver une table</span><span class="d-state" data-open><i class="d-led"></i><b>Ouvert</b></span></div>
+    </div>
+    <i class="bs-plate"></i>
+  </section>
+  <section class="bs-ardoise" data-sec="ardoise">
+    <div class="bs-ard-l">
+      <div class="d-tabs bs-days" data-days></div>
+      <div class="bs-board">
+        <span class="bs-chalk-t" data-daytitle>L'ardoise du jour</span>
+        <ul data-menu></ul>
+        <p class="bs-formule">Formule midi : entrée + plat ou plat + dessert, 21 €</p>
+      </div>
+    </div>
+    <i class="bs-dessert" data-rv></i>
+  </section>
+  <section class="bs-salle" data-sec="salle">
+    <i class="bs-salle-pic" data-rv></i>
+    <div data-rv><span class="d-mono">La salle</span><h4>Trente couverts,<br>un comptoir.</h4><p>On se serre un peu, on parle au voisin, et le café se prend debout. C'est fait exprès.</p></div>
+  </section>
+  <section class="bs-prod">
+    <div data-rv><span class="d-mono">Nos fournisseurs</span><h4>On ne va<br>pas loin.</h4></div>
+    <ul>
+      <li data-rv><small>Le pain</small><b>Maison Lemoine</b><span>place du Marché</span></li>
+      <li data-rv><small>Les fromages</small><b>Fromagerie Bertrand</b><span>à deux portes d'ici</span></li>
+      <li data-rv><small>Les légumes</small><b>Le marché</b><span>mardi et vendredi matin</span></li>
+      <li data-rv><small>Le vin</small><b>Des vignerons</b><span>qu'on appelle par leur prénom</span></li>
+    </ul>
+  </section>
+  <section class="bs-resa" data-sec="resa">
+    <div data-rv><span class="d-mono">Réserver</span><h4>Une table,<br>vite fait.</h4><p>Confirmation immédiate. Au-delà de six, passez-nous un coup de fil.</p></div>
+    <div class="d-rz" data-rz data-fmt="Table pour {a}, {day} à {time}" data-times="12 h 00|12 h 30|13 h 00|19 h 30|20 h 00|20 h 30|21 h 00" data-rv>
+      <div class="d-rz-step"><span class="d-mono">1 · Combien ?</span><div class="d-chips" data-g="a"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><button type="button">6</button></div></div>
+      <div class="d-rz-step"><span class="d-mono">2 · Le jour</span><div class="d-chips" data-g="day"></div></div>
+      <div class="d-rz-step"><span class="d-mono">3 · L'heure</span><div class="d-chips" data-g="time"></div></div>
+      <div class="d-rz-end"><p data-sum>Choisissez le nombre de couverts, un jour et une heure.</p><button type="button" class="d-btn big" data-ok disabled>Réserver</button></div>
+      <div class="d-done" hidden><i class="d-check"></i><b>C'est réservé.</b><p data-sum2></p><small>Démonstration : aucune table n'a été réservée.</small><button type="button" class="d-link" data-again>Recommencer</button></div>
+    </div>
+  </section>
+  <section class="bs-info" data-sec="infos">
+    <div data-rv><span class="d-mono">Le midi</span><b>12 h – 14 h 30</b></div>
+    <div data-rv><span class="d-mono">Le soir</span><b>19 h – 22 h 30</b></div>
+    <div data-rv><span class="d-mono">Adresse</span><b>8, rue des Halles</b></div>
+    <div class="d-map" data-rv><i class="d-pin"></i></div>
+  </section>
+  <footer class="d-foot"><b data-brand>Chez Simone</b><span>Site d'exemple imaginé par Zven</span></footer>
+</div></template>
+
+<template id="demo-autre"><div class="d d-autre" data-key="autre" data-pal="bleu" data-ton="costaud">
+  <div class="d-top"><span data-open><i class="d-led"></i><b>Ouvert aujourd'hui</b></span><span>Votre adresse, ici</span></div>
+  <header class="d-nav"><b class="d-logo" data-brand>Votre commerce</b><nav><span data-go="services">Services</span><span data-go="horaires">Horaires</span><span data-go="contact">Contact</span></nav><span class="d-btn" data-go="contact">Nous appeler</span></header>
+  <section class="au-hero">
+    <h3 data-brand data-fit="16">Votre commerce</h3>
+    <p>Ici, la phrase qui dit ce que vous faites mieux que les autres. On l'écrit ensemble.</p>
+    <div class="d-row"><span class="d-btn big" data-go="contact">Nous appeler</span><span class="d-link" data-go="contact">Itinéraire →</span></div>
+    <div class="au-burst">En ligne<br>24 h / 24</div>
+  </section>
+  <aside class="au-lab" aria-label="Personnaliser l'aperçu">
+    <div><b class="au-lab-t">À vos couleurs</b><div class="au-sw" data-g="pal"><button type="button" class="on" data-v="bleu" aria-label="Bleu vif"></button><button type="button" data-v="brique" aria-label="Brique"></button><button type="button" data-v="sapin" aria-label="Vert sapin"></button><button type="button" data-v="nuit" aria-label="Noir"></button><button type="button" data-v="creme" aria-label="Crème"></button></div></div>
+    <div><b class="au-lab-t">À votre ton</b><div class="d-chips" data-g="ton"><button type="button" class="on" data-v="costaud">Costaud</button><button type="button" data-v="elegant">Élégant</button><button type="button" data-v="chaleureux">Chaleureux</button></div></div>
+  </aside>
+  <section class="au-serv" data-sec="services">
+    <div class="au-h"><div data-rv><span class="d-mono">Ce que vous proposez</span><h4>Vos services,<br>vos prix. Clairs.</h4></div><span class="au-note">vos vraies photos, ici ↘</span></div>
+    <div class="au-cards">
+      <article data-rv><i class="au-ph"><span>Votre photo</span></i><b>Votre spécialité</b><p>Deux lignes pour l'expliquer simplement, avec vos mots.</p><em>Votre prix</em></article>
+      <article data-rv><i class="au-ph"><span>Votre photo</span></i><b>Votre deuxième force</b><p>Ce que vos clients vous demandent le plus souvent.</p><em>Votre prix</em></article>
+      <article data-rv><i class="au-ph"><span>Votre photo</span></i><b>Le petit plus</b><p>Ce que vous faites et que les autres ne font pas.</p><em>Votre prix</em></article>
+    </div>
+  </section>
+  <section class="au-hor" data-sec="horaires">
+    <div data-rv>
+      <span class="d-mono">Horaires</span>
+      <h4>Ouvert&nbsp;?<br>La réponse<br>tout de suite.</h4>
+      <p class="au-state" data-open><i class="d-led"></i><b>Ouvert</b></p>
+      <span class="au-note">↑ se met à jour tout seul, selon l'heure</span>
+    </div>
+    <dl data-hours class="au-week" data-rv>
+      <dt data-d="1">Lundi</dt><dd>9 h – 12 h · 14 h – 19 h</dd>
+      <dt data-d="2">Mardi</dt><dd>9 h – 12 h · 14 h – 19 h</dd>
+      <dt data-d="3">Mercredi</dt><dd>9 h – 12 h · 14 h – 19 h</dd>
+      <dt data-d="4">Jeudi</dt><dd>9 h – 12 h · 14 h – 19 h</dd>
+      <dt data-d="5">Vendredi</dt><dd>9 h – 12 h · 14 h – 19 h</dd>
+      <dt data-d="6">Samedi</dt><dd>9 h – 12 h</dd>
+      <dt data-d="0">Dimanche</dt><dd>Fermé</dd>
+    </dl>
+  </section>
+  <section class="au-avis">
+    <div class="au-h"><div data-rv><span class="d-mono">Avis clients</span><h4>Vos vrais avis<br>Google.</h4></div><span class="au-note">ceux de vos clients, jamais des faux ↘</span></div>
+    <div class="au-avis-row">
+      <article data-rv><span class="au-stars">★★★★★</span><i></i><i></i><i class="s"></i><small>Un de vos clients</small></article>
+      <article data-rv><span class="au-stars">★★★★★</span><i></i><i class="s"></i><small>Une de vos clientes</small></article>
+      <article data-rv><span class="au-stars">★★★★★</span><i></i><i></i><i class="s"></i><small>Un habitué</small></article>
+    </div>
+  </section>
+  <section class="au-contact" data-sec="contact">
+    <div data-rv>
+      <span class="d-mono">Vous joindre</span>
+      <h4>Un clic,<br>ça sonne.</h4>
+      <div class="d-row"><span class="d-btn big">Appeler · votre numéro</span><span class="d-link">Itinéraire →</span></div>
+      <p>Votre adresse, ici. Le plan s'ouvre directement dans le téléphone de vos clients.</p>
+    </div>
+    <div class="d-map" data-rv><i class="d-pin"></i></div>
+  </section>
+  <div class="d-marq"><span>Vos photos ✦ Vos textes ✦ Vos couleurs ✦ Votre ton ✦ Vos photos ✦ Vos textes ✦ Vos couleurs ✦ Votre ton ✦ Vos photos ✦ Vos textes ✦ Vos couleurs ✦ Votre ton ✦ Vos photos ✦ Vos textes ✦ Vos couleurs ✦ Votre ton ✦&nbsp;</span></div>
+  <footer class="d-foot"><b data-brand>Votre commerce</b><span>Site d'exemple imaginé par Zven</span></footer>
+</div></template>
+
+<script src="main.js?v=20"></script>
+<script src="demos.js?v=20"></script>
+</body>
+</html>
