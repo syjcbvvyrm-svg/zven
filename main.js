@@ -78,35 +78,6 @@ updateClock();
 setInterval(updateClock, 15000);
 
 /* ---------------------------------------------------------
-   Tableau à lettres : chaque lettre est posée à la main,
-   un peu de travers, puis elles arrivent une à une
---------------------------------------------------------- */
-(function letterBoard() {
-  const board = $('#board'); if (!board) return;
-  let n = 0;
-  const jitter = k => (Math.random() * 2 - 1) * k;
-  (function walk(node) {
-    [...node.childNodes].forEach(c => {
-      if (c.nodeType !== 3) return walk(c);
-      const frag = document.createDocumentFragment();
-      c.textContent.split(/(\s+)/).forEach(w => {
-        if (!w) return;
-        if (/^\s+$/.test(w)) return frag.append(' ');
-        const word = document.createElement('span'); word.className = 'bw';
-        [...w].forEach(ch => {
-          const l = document.createElement('span'); l.className = 'bl'; l.textContent = ch;
-          l.style.cssText = `--r:${jitter(2.2).toFixed(2)}deg;--y:${jitter(1.3).toFixed(2)}px;--n:${n++}`;
-          word.append(l);
-        });
-        frag.append(word);
-      });
-      c.replaceWith(frag);
-    });
-  })(board);
-  if (!RM) board.classList.add('set');
-})();
-
-/* ---------------------------------------------------------
    Affiche : lignes ajustées à la largeur
 --------------------------------------------------------- */
 const poster = $('#poster'), rig = $('#rig'), hero = $('#hero');
@@ -738,6 +709,14 @@ function toggleMenu(o) {
 }
 menuBtn.addEventListener('click', () => { const o = !menu.classList.contains('open'); toggleMenu(o); if (!o) settleBars(); });
 $$('a', menu).forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+// la nuit ne tombe que sur le haut de page et la rue : la barre du haut prend leurs couleurs quand elle passe dessus
+const nightZones = new Set();
+const nightIO = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? nightZones.add(e.target) : nightZones.delete(e.target));
+  nav.classList.toggle('over-night', nightZones.size > 0);
+}, { rootMargin: '0px 0px -93% 0px' });
+[$('#hero'), street].forEach(z => nightIO.observe(z));
+
 
 /* ---------------------------------------------------------
    Boucle principale
