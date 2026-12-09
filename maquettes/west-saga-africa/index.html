@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette — West Saga Africa, restaurant africain à Dijon, sur place, à emporter, livraison</title>
+<meta name="description" content="West Saga Africa, fast food africain rue d’Auxonne à Dijon : mafé, yassa, thieb, attiéké, pastels, bissap. Sur place, à emporter et livraison à domicile.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7E1236">
+<link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maquette — West Saga Africa, Dijon">
+<meta property="og:description" content="Maquette proposée par Zven pour West Saga Africa, fast food africain rue d’Auxonne à Dijon.">
+<meta property="og:image" content="https://zvenweb.fr/maquettes/west-saga-africa/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<div class="maquette" role="note">
+  <p>Maquette proposée par Zven — ce n’est pas le site officiel de West Saga Africa. <a href="https://zvenweb.fr/?pour=West+Saga+Africa&amp;m=restaurant">zvenweb.fr</a></p>
+</div>
+
+<header class="top">
+  <a class="top__nom" href="#haut">West Saga Africa</a>
+  <nav class="top__nav" aria-label="Sections">
+    <a href="#carte">La carte</a>
+    <a href="#formules">Formules</a>
+    <a href="#horaires">Horaires</a>
+    <a href="#acces">Accès</a>
+  </nav>
+  <a class="top__tel" href="tel:+33380513055">03 80 51 30 55</a>
+</header>
+
+<!-- Ruban des prix, statique si mouvement réduit -->
+<div class="ruban" aria-hidden="true">
+  <div class="ruban__piste">
+    <span>Mafé 14,00</span><span>Yassa 14,00</span><span>Thieb 14,00</span><span>Attiéké 16,00</span><span>Alloco 4,50</span><span>Pastels thon 6,50</span><span>Bissap 3,50</span><span>Thiakry 4,50</span>
+    <span>Mafé 14,00</span><span>Yassa 14,00</span><span>Thieb 14,00</span><span>Attiéké 16,00</span><span>Alloco 4,50</span><span>Pastels thon 6,50</span><span>Bissap 3,50</span><span>Thiakry 4,50</span>
+  </div>
+</div>
+
+<main id="haut">
+
+  <!-- Accroche : le tableau du comptoir -->
+  <section class="une" aria-labelledby="titre">
+    <div class="une__texte">
+      <p class="statut" id="statut" aria-live="polite"><span class="statut__point" aria-hidden="true"></span><span class="statut__txt">Du mardi au dimanche</span></p>
+      <h1 id="titre" class="une__titre"><span>West</span> <span>Saga</span> <span>Africa</span></h1>
+      <p class="une__accroche">Le fast food au goût d’Afrique, rue d’Auxonne à Dijon.</p>
+      <ul class="une__modes" aria-label="Services">
+        <li>Sur place</li>
+        <li>À emporter</li>
+        <li>Livraison</li>
+      </ul>
+      <div class="boutons une__boutons">
+        <a class="btn btn--plein" href="tel:+33380513055"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler le 03 80 51 30 55</a>
+        <a class="btn btn--trait" href="https://www.google.com/maps/dir/?api=1&amp;destination=64+rue+d%27Auxonne%2C+21000+Dijon" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+      <p class="note-google"><strong>4,9</strong> sur 5 sur Google · 1 188 avis</p>
+    </div>
+
+    <figure class="assiette" aria-labelledby="assiette-legende">
+      <div class="assiette__choix" role="group" aria-label="Choisir un plat">
+        <button type="button" class="choix" data-plat="mafe" aria-pressed="true">Mafé</button>
+        <button type="button" class="choix" data-plat="yassa" aria-pressed="false">Yassa</button>
+        <button type="button" class="choix" data-plat="thieb" aria-pressed="false">Thieb</button>
+        <button type="button" class="choix" data-plat="attieke" aria-pressed="false">Attiéké</button>
+      </div>
+      <div class="assiette__corps">
+        <svg class="assiette__svg" viewBox="0 0 200 200" width="320" height="320" role="img" aria-labelledby="assiette-legende">
+          <defs>
+            <pattern id="grain" width="9" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+              <ellipse cx="2.5" cy="2" rx="2" ry=".9" fill="rgba(28,20,18,.16)"/>
+              <ellipse cx="7" cy="5.5" rx="2" ry=".9" fill="rgba(28,20,18,.12)"/>
+            </pattern>
+          </defs>
+          <circle cx="100" cy="100" r="96" fill="#FFFCF5" stroke="#1C1412" stroke-width="3"/>
+          <circle cx="100" cy="100" r="82" fill="none" stroke="#1C1412" stroke-opacity=".14" stroke-width="1.5"/>
+          <path id="p-base" class="zone" stroke="#1C1412" stroke-opacity=".12" stroke-width="1.2" d="M100 36c22 0 42 9 54 26 10 15 12 35 5 52-8 21-28 39-56 40-26 1-49-12-58-34-8-19-5-42 9-58 12-15 27-26 46-26z" fill="#FBF6EA"/>
+          <path d="M100 36c22 0 42 9 54 26 10 15 12 35 5 52-8 21-28 39-56 40-26 1-49-12-58-34-8-19-5-42 9-58 12-15 27-26 46-26z" fill="url(#grain)"/>
+          <g transform="translate(9 -7)"><path id="p-sauce" class="zone" d="M117 56c17 0 32 12 34 29 2 18-9 35-27 40-17 5-35-2-42-18-7-15-2-33 11-43 7-5 15-8 24-8z" fill="#A8641C"/>
+          <g id="p-garni"></g></g>
+        </svg>
+        <figcaption id="assiette-legende" class="assiette__legende">
+          <p class="assiette__nom"><span id="plat-nom">Mafé</span> <span class="prix" id="plat-prix">14,00</span></p>
+          <ul id="plat-liste">
+            <li><i style="--c:#FBF6EA"></i>Riz blanc parfumé</li>
+            <li><i style="--c:#A8641C"></i>Sauce arachide</li>
+            <li><i style="--c:#E57A2E"></i>Carottes</li>
+            <li><i style="--c:#7A3F1D"></i>Poulet, ou bœuf (+1,00)</li>
+          </ul>
+        </figcaption>
+      </div>
+    </figure>
+  </section>
+
+  <!-- La carte -->
+  <section class="carte" id="carte" aria-labelledby="carte-titre">
+    <div class="enveloppe">
+      <header class="tete">
+        <h2 id="carte-titre">La carte</h2>
+        <p>Plats faits maison avec des produits frais. Prix en euros.</p>
+      </header>
+
+      <nav class="sauts" aria-label="Rubriques de la carte">
+        <a href="#c-plats">Plats</a>
+        <a href="#c-entrees">Entrées</a>
+        <a href="#c-accomp">Accompagnements</a>
+        <a href="#c-desserts">Desserts</a>
+        <a href="#c-boissons">Boissons</a>
+      </nav>
+
+      <div class="tableau">
+        <div class="rubrique rubrique--plats" id="c-plats">
+          <h3>Plats</h3>
+          <p class="poisson" id="poisson">Poisson le vendredi et le samedi seulement.</p>
+          <ul class="lignes lignes--grandes">
+            <li><span class="n">Mafé</span><span class="p">14,00</span>
+              <p class="c">Poulet, ou viande de bœuf (+1,00). Sauce arachide, carottes, riz blanc parfumé.</p></li>
+            <li><span class="n">Yassa</span><span class="p">14,00</span>
+              <p class="c">Poulet, sauce oignons, olives, carottes, riz blanc parfumé.</p></li>
+            <li><span class="n">Thieb</span><span class="p">14,00</span>
+              <p class="c">Poulet, ou poisson (+3,00). Carottes, aubergines, chou, riz cassé rouge.</p></li>
+            <li><span class="n">Attiéké</span><span class="p">16,00</span>
+              <p class="c">Poulet sauce crudités (concombre, tomates, oignons), ou poisson (+3,00). Semoule de manioc.</p></li>
+            <li><span class="n">Ailes de poulet ×4</span><span class="p">12,50</span>
+              <p class="c">Sauce oignons caramélisés, accompagnement au choix.</p></li>
+          </ul>
+        </div>
+
+        <div class="colonne">
+          <div class="rubrique" id="c-entrees">
+            <h3>Entrées</h3>
+            <ul class="lignes">
+              <li><span class="n">Accras de morue ×4</span><span class="p">4,90</span></li>
+              <li><span class="n">Pastels thon ×4</span><span class="p">6,50</span><p class="c">Sauces au choix.</p></li>
+              <li><span class="n">Pastels viande hachée ×4</span><span class="p">7,50</span><p class="c">Sauces au choix.</p></li>
+              <li><span class="n">Salade West veggie</span><span class="p">7,90</span></li>
+              <li><span class="n">Salade West thon</span><span class="p">8,90</span></li>
+              <li><span class="n">Salade West poulet</span><span class="p">9,90</span></li>
+            </ul>
+          </div>
+
+          <div class="rubrique" id="c-accomp">
+            <h3>Accompagnements</h3>
+            <ul class="lignes">
+              <li><span class="n">Alloco</span><span class="p">4,50</span></li>
+              <li><span class="n">Frites de patate douce</span><span class="p">4,50</span></li>
+              <li><span class="n">Nuggets ×4</span><span class="p">4,50</span></li>
+              <li><span class="n">Riz blanc</span><span class="p">4,00</span></li>
+              <li><span class="n">Riz rouge</span><span class="p">4,00</span></li>
+            </ul>
+            <h3 class="h3--petit">Sauces</h3>
+            <ul class="lignes">
+              <li><span class="n">Pastels</span><span class="p">1,50</span></li>
+              <li><span class="n">Verte</span><span class="p">2,00</span></li>
+              <li><span class="n">Piment</span><span class="p">1,00</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="colonne">
+          <div class="rubrique" id="c-desserts">
+            <h3>Desserts</h3>
+            <ul class="lignes">
+              <li><span class="n">Thiakry / dégué</span><span class="p">4,50</span></li>
+              <li><span class="n">Tiramisu maison</span><span class="p">4,50</span></li>
+              <li><span class="n">Beignets ×8</span><span class="p">6,00</span><p class="c">Sucre +0,50, Nutella +1,00, spéculoos +1,00.</p></li>
+            </ul>
+          </div>
+
+          <div class="rubrique" id="c-boissons">
+            <h3>Boissons</h3>
+            <ul class="lignes">
+              <li><span class="n">Bissap ou gingembre</span><span class="p">3,50</span></li>
+              <li><span class="n">Carafe de bissap (1 L)</span><span class="p">12,00</span></li>
+              <li><span class="n">Vimto</span><span class="p">3,00</span></li>
+              <li><span class="n">Boisson 33 cl</span><span class="p">2,00</span></li>
+              <li><span class="n">Eau gazeuse</span><span class="p">1,70</span></li>
+              <li><span class="n">Eau plate</span><span class="p">1,00</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formules : des additions -->
+  <section class="formules" id="formules" aria-labelledby="formules-titre">
+    <div class="enveloppe">
+      <h2 id="formules-titre">Les formules</h2>
+    </div>
+    <ol class="additions">
+      <li class="addition addition--bissap">
+        <div class="enveloppe">
+          <h3>West-Libreville</h3>
+          <p class="calcul"><span>Entrée au choix</span><b aria-hidden="true">+</b><span>Plat à la carte</span><b aria-hidden="true">+</b><span>Boisson 33 cl</span><span class="total"><b aria-hidden="true">=</b>&nbsp;<strong>22,90&nbsp;<small>€</small></strong></span></p>
+        </div>
+      </li>
+      <li class="addition addition--arachide">
+        <div class="enveloppe">
+          <h3>West-Conakry</h3>
+          <p class="calcul"><span>Entrée au choix</span><b aria-hidden="true">+</b><span>Plat à la carte</span><b aria-hidden="true">+</b><span>Boisson 33 cl</span><b aria-hidden="true">+</b><span>Dessert au choix</span><span class="total"><b aria-hidden="true">=</b>&nbsp;<strong>27,90&nbsp;<small>€</small></strong></span></p>
+        </div>
+      </li>
+      <li class="addition addition--gingembre">
+        <div class="enveloppe">
+          <h3>West-Kirikou <em>moins de 12 ans</em></h3>
+          <p class="calcul"><span>3 pastels ou 4 nuggets</span><b aria-hidden="true">+</b><span>Accompagnement au choix</span><b aria-hidden="true">+</b><span>Capri-Sun ou eau</span><span class="total"><b aria-hidden="true">=</b>&nbsp;<strong>8,50&nbsp;<small>€</small></strong></span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Horaires : la règle 11 h – 23 h -->
+  <section class="horaires" id="horaires" aria-labelledby="horaires-titre">
+    <div class="enveloppe">
+      <header class="tete">
+        <h2 id="horaires-titre">Les horaires</h2>
+        <p>Midi et soir, sur place, à emporter ou livré.</p>
+      </header>
+      <div class="regle" aria-hidden="true"><span style="--h:0">11 h</span><span style="--h:3">14 h</span><span style="--h:7">18 h</span><span style="--h:12">23 h</span></div>
+      <ul class="semaine">
+        <li data-j="1" class="ferme"><span class="jour">Lundi</span><span class="piste"></span><span class="heures">Fermé</span></li>
+        <li data-j="2"><span class="jour">Mardi</span><span class="piste"><i class="midi"></i><i class="soir"></i></span><span class="heures">11 h 30 – 14 h · 18 h – 23 h</span></li>
+        <li data-j="3"><span class="jour">Mercredi</span><span class="piste"><i class="midi"></i><i class="soir"></i></span><span class="heures">11 h 30 – 14 h · 18 h – 23 h</span></li>
+        <li data-j="4"><span class="jour">Jeudi</span><span class="piste"><i class="midi"></i><i class="soir"></i></span><span class="heures">11 h 30 – 14 h · 18 h – 23 h</span></li>
+        <li data-j="5"><span class="jour">Vendredi</span><span class="piste"><i class="soir"></i></span><span class="heures">18 h – 23 h</span></li>
+        <li data-j="6"><span class="jour">Samedi</span><span class="piste"><i class="midi"></i><i class="soir"></i></span><span class="heures">11 h 30 – 14 h · 18 h – 23 h</span></li>
+        <li data-j="0"><span class="jour">Dimanche</span><span class="piste"><i class="soir"></i></span><span class="heures">18 h – 23 h</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Accès et livraison -->
+  <section class="acces" id="acces" aria-labelledby="acces-titre">
+    <div class="enveloppe acces__grille">
+      <div class="acces__adresse">
+        <h2 id="acces-titre">Venir, appeler, se faire livrer</h2>
+        <p class="adresse">64 rue d’Auxonne<br>21000 Dijon</p>
+        <div class="boutons">
+          <a class="btn btn--plein" href="https://www.google.com/maps/dir/?api=1&amp;destination=64+rue+d%27Auxonne%2C+21000+Dijon" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+          <a class="btn btn--trait" href="tel:+33380513055">03 80 51 30 55</a>
+        </div>
+        <p class="courriel"><a href="mailto:westafrica224@gmail.com">westafrica224@gmail.com</a></p>
+      </div>
+
+      <div class="acces__infos">
+        <div class="bloc bloc--livraison">
+          <h3>Livraison à domicile</h3>
+          <p>Commandez par téléphone au <a href="tel:+33380513055">03 80 51 30 55</a>.</p>
+        </div>
+        <div class="bloc">
+          <h3>Sur place</h3>
+          <ul class="puces">
+            <li>Accessible aux personnes à mobilité réduite</li>
+            <li>Parking en libre-service</li>
+            <li>Wi-Fi gratuit</li>
+          </ul>
+        </div>
+        <div class="bloc">
+          <h3>Paiement</h3>
+          <p>Espèces, carte bancaire (Visa, Mastercard, Maestro), sans contact, Apple Pay.</p>
+        </div>
+        <div class="bloc">
+          <h3>Suivre le restaurant</h3>
+          <p class="reseaux">
+            <a href="https://www.instagram.com/westafriica" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/profile.php?id=100086744942339" target="_blank" rel="noopener">Facebook</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="enveloppe">
+    <p class="pied__nom">West Saga Africa</p>
+    <p>64 rue d’Auxonne, 21000 Dijon · <a href="tel:+33380513055">03 80 51 30 55</a></p>
+    <p class="pied__zven">Maquette réalisée par Zven (<a href="https://zvenweb.fr/?pour=West+Saga+Africa&amp;m=restaurant">zvenweb.fr</a>)</p>
+  </div>
+</footer>
+
+<nav class="barre-appel" aria-label="Contact rapide">
+  <a href="tel:+33380513055" class="barre-appel__tel">Appeler</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=64+rue+d%27Auxonne%2C+21000+Dijon" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script src="main.js?v=3" defer></script>
+</body>
+</html>

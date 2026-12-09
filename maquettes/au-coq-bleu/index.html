@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette — Au Coq Bleu, restaurant bourguignon à Beaune</title>
+<meta name="description" content="Au Coq Bleu, restaurant bourguignon au 10 rue Carnot à Beaune : spécialités bourguignonnes, meurettes, viandes et burgers. Horaires, réservation par téléphone, itinéraire.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3A9E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maquette — Au Coq Bleu, restaurant bourguignon à Beaune">
+<meta property="og:description" content="Proposition de site par Zven pour le restaurant Au Coq Bleu, 10 rue Carnot, Beaune.">
+<meta property="og:image" content="https://zvenweb.fr/maquettes/au-coq-bleu/og.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Spectral:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=6">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Au Coq Bleu",
+  "servesCuisine": "Cuisine bourguignonne",
+  "telephone": "+33345635898",
+  "email": "reservation.aucoqbleu@gmail.com",
+  "acceptsReservations": true,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10 rue Carnot",
+    "postalCode": "21200",
+    "addressLocality": "Beaune",
+    "addressCountry": "FR"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Au%20Coq%20Bleu%2010%20rue%20Carnot%2021200%20Beaune",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Friday", "Saturday", "Sunday"], "opens": "12:00", "closes": "15:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "19:00", "closes": "21:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday", "Sunday"], "opens": "19:00", "closes": "22:00"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="maquette" role="note">
+  <p>Maquette proposée par Zven — ce n’est pas le site officiel du restaurant Au Coq Bleu. <a href="https://zvenweb.fr/?pour=Au+Coq+Bleu&amp;m=restaurant">zvenweb.fr</a></p>
+</div>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="coq" viewBox="0 0 200 160">
+    <path fill="currentColor" d="M16 22 74 78 60 92Z M4 56 70 92 60 104Z M10 92 66 104 62 116Z"/>
+    <path fill="currentColor" d="M56 80 122 70 150 96 124 124 76 124 58 108Z"/>
+    <path fill="currentColor" d="M118 82 134 40 158 40 150 92Z"/>
+    <path fill="var(--bleu-fonce)" d="M78 96 126 84 120 104 96 116Z"/>
+    <circle fill="currentColor" cx="148" cy="34" r="15"/>
+    <path fill="var(--brique)" d="M134 24 139 8 146 18 152 4 157 17 164 9 164 26Z"/>
+    <path fill="var(--ocre)" d="M161 29 180 35 161 41Z"/>
+    <ellipse fill="var(--brique)" cx="158" cy="51" rx="4.5" ry="8"/>
+    <circle fill="var(--papier)" cx="151" cy="31" r="3"/>
+    <path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M96 122 92 148M114 122 118 148"/>
+  </symbol>
+</svg>
+
+<header class="haut">
+  <div class="haut__texte">
+    <p class="surtitre">Restaurant bourguignon · Beaune</p>
+    <h1 class="titre"><span>Au Coq</span> <span>Bleu</span></h1>
+    <p class="chapo">Spécialités bourguignonnes, meurettes, viandes et burgers, au 10&nbsp;rue&nbsp;Carnot.</p>
+    <a class="pancarte" id="pancarte" href="#horaires"><span class="pancarte__pastille" aria-hidden="true"></span><span id="pancarte-texte">Voir les horaires</span></a>
+    <div class="actions">
+      <a class="bouton bouton--plein" href="tel:+33345635898">Réserver au 03&nbsp;45&nbsp;63&nbsp;58&nbsp;98</a>
+      <a class="bouton" href="#acces">Venir au restaurant</a>
+    </div>
+  </div>
+
+  <div class="girouette" id="girouette">
+    <svg class="girouette__dessin" viewBox="0 40 320 290" role="img" aria-labelledby="girouette-titre">
+      <title id="girouette-titre">Girouette surmontée d’un coq bleu</title>
+      <g class="vane">
+        <g class="vane__tourne">
+          <path class="fleche" d="M70 168h180l-14-10v20l14-10" />
+          <path class="fleche__queue" d="M70 168l-22-16h18l20 16-20 16H48Z"/>
+          <use href="#coq" x="78" y="44" width="164" height="132" class="coq"/>
+        </g>
+      </g>
+      <line class="mat" x1="160" y1="168" x2="160" y2="330"/>
+      <circle class="boule" cx="160" cy="168" r="7"/>
+      <line class="mat" x1="54" y1="226" x2="266" y2="226"/>
+      <g class="plaque plaque--ferme" transform="translate(6 206)">
+        <rect width="96" height="40" rx="3"/>
+        <text x="48" y="27">FERMÉ</text>
+      </g>
+      <g class="plaque plaque--ouvert" transform="translate(218 206)">
+        <rect width="96" height="40" rx="3"/>
+        <text x="48" y="27">OUVERT</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<div class="tuiles" aria-hidden="true"></div>
+
+<main>
+
+<section class="carte" aria-labelledby="carte-titre">
+  <div class="bloc">
+    <h2 id="carte-titre" class="t2">À la carte</h2>
+    <ul class="mets">
+      <li>spécialités bourguignonnes</li>
+      <li>diverses spécialités de coq</li>
+      <li>meurettes</li>
+      <li>viandes</li>
+      <li>burgers</li>
+    </ul>
+    <p><a class="bouton bouton--clair" href="https://cdn.website.dish.co/media/d9/e4/10307325/Menu-1.pdf" rel="noopener">Voir la carte <small>(PDF, 480&nbsp;Ko)</small></a></p>
+  </div>
+</section>
+
+<section class="note" aria-labelledby="note-titre">
+  <div class="bloc note__inner">
+    <p class="note__chiffre" aria-hidden="true">4,9</p>
+    <div>
+      <h2 id="note-titre" class="t3"><span class="lecteur">4,9 </span>sur 5 sur Google, pour 2&nbsp;455&nbsp;avis</h2>
+      <p class="petit">Note relevée sur la fiche Google du restaurant le 9 décembre 2026.</p>
+      <p><a class="lien" href="https://www.google.com/maps/search/?api=1&amp;query=Au%20Coq%20Bleu%2010%20rue%20Carnot%2021200%20Beaune" rel="noopener">Lire les avis sur Google</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="horaires" id="horaires" aria-labelledby="horaires-titre">
+  <div class="bloc">
+    <h2 id="horaires-titre" class="t2">Quand venir</h2>
+    <p class="intro">Le restaurant ouvre midi et soir, et ferme le mercredi et le jeudi. La colonne «&nbsp;service&nbsp;» donne les heures où la cuisine prend les commandes.</p>
+    <table class="semaine">
+      <thead>
+        <tr><th scope="col">Jour</th><th scope="col">Ouvert</th><th scope="col">Service</th></tr>
+      </thead>
+      <tbody>
+        <tr data-jour="1"><th scope="row">Lundi</th><td>12&nbsp;h&nbsp;– 15&nbsp;h<br>19&nbsp;h&nbsp;– 21&nbsp;h&nbsp;30</td><td>—</td></tr>
+        <tr data-jour="2"><th scope="row">Mardi</th><td>12&nbsp;h&nbsp;– 15&nbsp;h<br>19&nbsp;h&nbsp;– 21&nbsp;h&nbsp;30</td><td>12&nbsp;h&nbsp;– 14&nbsp;h<br>19&nbsp;h&nbsp;– 20&nbsp;h&nbsp;30</td></tr>
+        <tr data-jour="3" class="ferme"><th scope="row">Mercredi</th><td colspan="2">Fermé</td></tr>
+        <tr data-jour="4" class="ferme"><th scope="row">Jeudi</th><td colspan="2">Fermé</td></tr>
+        <tr data-jour="5"><th scope="row">Vendredi</th><td>12&nbsp;h&nbsp;– 15&nbsp;h<br>19&nbsp;h&nbsp;– 22&nbsp;h</td><td>12&nbsp;h&nbsp;– 14&nbsp;h<br>19&nbsp;h&nbsp;– 20&nbsp;h&nbsp;30</td></tr>
+        <tr data-jour="6"><th scope="row">Samedi</th><td>12&nbsp;h&nbsp;– 15&nbsp;h<br>19&nbsp;h&nbsp;– 22&nbsp;h</td><td>12&nbsp;h&nbsp;– 14&nbsp;h<br>19&nbsp;h&nbsp;– 20&nbsp;h&nbsp;30</td></tr>
+        <tr data-jour="0"><th scope="row">Dimanche</th><td>12&nbsp;h&nbsp;– 15&nbsp;h&nbsp;30<br>19&nbsp;h&nbsp;– 22&nbsp;h</td><td>12&nbsp;h&nbsp;– 14&nbsp;h&nbsp;30<br>19&nbsp;h&nbsp;– 20&nbsp;h&nbsp;30</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="tuiles" aria-hidden="true"></div>
+
+<section class="reserver" id="reserver" aria-labelledby="reserver-titre">
+  <div class="bloc">
+    <h2 id="reserver-titre" class="t2">Réserver une table</h2>
+    <div class="reserver__grille">
+      <a class="canal" href="tel:+33345635898">
+        <span class="canal__mode">Par téléphone</span>
+        <span class="canal__valeur">03 45 63 58 98</span>
+      </a>
+      <a class="canal" href="mailto:reservation.aucoqbleu@gmail.com">
+        <span class="canal__mode">Par e-mail</span>
+        <span class="canal__valeur canal__valeur--mail">reservation.aucoqbleu<wbr>@gmail.com</span>
+      </a>
+    </div>
+    <ul class="services">
+      <li>Terrasse</li>
+      <li>Accessible aux personnes à mobilité réduite</li>
+      <li>Événements privés</li>
+    </ul>
+    <p class="petit paiement">Paiement&nbsp;: Visa, MasterCard, American Express, Diners Club, carte de débit, sans contact.</p>
+  </div>
+</section>
+
+<section class="acces" id="acces" aria-labelledby="acces-titre">
+  <div class="bloc acces__inner">
+    <div>
+      <h2 id="acces-titre" class="t2">Nous trouver</h2>
+      <p class="plaque-rue" aria-label="Adresse&nbsp;: 10 rue Carnot, 21200 Beaune">
+        <span class="plaque-rue__num">10</span>
+        <span class="plaque-rue__nom">Rue Carnot</span>
+        <span class="plaque-rue__ville">21200 Beaune</span>
+      </p>
+    </div>
+    <div class="acces__actions">
+      <a class="bouton bouton--plein" href="https://www.google.com/maps/dir/?api=1&amp;destination=10%20rue%20Carnot%2C%2021200%20Beaune" rel="noopener">Itinéraire Google Maps</a>
+      <a class="bouton" href="tel:+33345635898">Appeler le restaurant</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pied">
+  <div class="bloc">
+    <p class="pied__nom">Au Coq Bleu</p>
+    <p>10 rue Carnot, 21200 Beaune · <a href="tel:+33345635898">03 45 63 58 98</a></p>
+    <p class="pied__zven">Maquette réalisée par Zven (<a href="https://zvenweb.fr/?pour=Au+Coq+Bleu&amp;m=restaurant">zvenweb.fr</a>)</p>
+  </div>
+</footer>
+
+<nav class="barre" aria-label="Actions rapides">
+  <a href="tel:+33345635898">Appeler</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=10%20rue%20Carnot%2C%2021200%20Beaune" rel="noopener">Itinéraire</a>
+</nav>
+
+<script src="main.js?v=4" defer></script>
+</body>
+</html>

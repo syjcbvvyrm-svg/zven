@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette — Café de l’Industrie, café-brasserie près des Halles à Dijon</title>
+<meta name="description" content="Café de l’Industrie, café-brasserie au 15 rue des Godrans, près des Halles de Dijon. Ouvert du mardi au samedi de 6 h 30 à 1 h : petit-déjeuner, déjeuner du marché, apéro.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2A1510">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maquette — Café de l’Industrie, Dijon">
+<meta property="og:description" content="De 6 h 30 à 1 h, près des Halles de Dijon. Maquette de site proposée par Zven.">
+<meta property="og:url" content="https://zvenweb.fr/maquettes/cafe-de-l-industrie/">
+<meta property="og:image" content="https://zvenweb.fr/maquettes/cafe-de-l-industrie/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Café de l’Industrie, de 6 h 30 à 1 h, près des Halles de Dijon">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Big+Shoulders+Display:wght@600;800;900&display=swap">
+<link rel="stylesheet" href="style.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Café de l’Industrie",
+  "description": "Café-brasserie près des Halles de Dijon : petit-déjeuner, déjeuner, apéro.",
+  "servesCuisine": "Française",
+  "telephone": "+33380302081",
+  "email": "lindustrie0479@orange.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15 rue des Godrans",
+    "postalCode": "21000",
+    "addressLocality": "Dijon",
+    "addressCountry": "FR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "06:30",
+    "closes": "01:00"
+  }],
+  "acceptsReservations": "True",
+  "paymentAccepted": "Espèces, carte bancaire, sans contact, tickets restaurant",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "1103" },
+  "sameAs": [
+    "https://www.facebook.com/people/Café-de-lIndustrie/100063795482815/",
+    "https://www.instagram.com/cafedelindustriedijon/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="maquette-bar" role="note">
+  <p>Maquette proposée par Zven — ce n’est pas le site officiel du Café de l’Industrie. <a href="https://zvenweb.fr/?pour=Caf%C3%A9+de+l%27Industrie&amp;m=restaurant">zvenweb.fr</a></p>
+</div>
+
+<header class="hero" id="haut">
+  <div class="wrap">
+    <p class="hero-kicker">Café-brasserie <span aria-hidden="true">·</span> à deux pas des Halles <span aria-hidden="true">·</span> Dijon</p>
+    <h1 class="hero-title"><span class="hero-small">Café de</span> <span class="hero-big">l’Industrie</span></h1>
+
+    <div class="clock" id="clock" aria-live="polite">
+      <p class="clock-now"><span id="clock-time">Du mardi au samedi</span><span class="clock-sep" aria-hidden="true"> — </span><strong id="clock-status">de 6 h 30 à 1 h du matin</strong></p>
+      <p class="clock-what" id="clock-what">Café du matin, déjeuner du marché, apéro du soir.</p>
+    </div>
+
+    <nav class="ruler" aria-label="La journée du café">
+      <div class="ruler-track">
+        <a href="#matin" class="seg seg-matin" style="--a:0;--b:5.5"><span>Matin</span></a>
+        <a href="#midi" class="seg seg-midi" style="--a:5.5;--b:8.5"><span>Midi</span></a>
+        <a href="#aprem" class="seg seg-aprem" aria-label="Après-midi" style="--a:8.5;--b:10.5"><span>Après-<br>midi</span></a>
+        <a href="#soir" class="seg seg-soir" style="--a:10.5;--b:18.5"><span>Soir</span></a>
+        <span class="needle" id="needle" hidden></span>
+      </div>
+      <div class="ruler-hours" aria-hidden="true">
+        <span style="--h:0">6h30</span>
+        <span style="--h:5.5">12h</span>
+        <span style="--h:8.5">15h</span>
+        <span style="--h:10.5">17h</span>
+        <span style="--h:18.5">1h</span>
+      </div>
+    </nav>
+
+    <div class="hero-actions">
+      <a class="btn btn-call" href="tel:+33380302081">Appeler le 03 80 30 20 81</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+de+l%27Industrie+15+rue+des+Godrans+21000+Dijon" target="_blank" rel="noopener">Itinéraire — 15 rue des Godrans</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 6 h 30 : LE MATIN -->
+  <section class="hour hour-matin" id="matin" aria-labelledby="t-matin">
+    <div class="wrap">
+      <div class="hour-head">
+        <p class="hour-mark" aria-hidden="true">6h30</p>
+        <h2 id="t-matin">Le petit-déjeuner</h2>
+        <p class="hour-lead">Ouverture à 6 h 30, du mardi au samedi. À prendre en salle ou en terrasse.</p>
+      </div>
+      <ul class="menu">
+        <li><span class="menu-name">Petit-déjeuner complet</span><span class="dots"></span><span class="menu-price">9,00 €</span><span class="menu-desc">Une boisson chaude au choix, un jus d’orange pressé, des tartines ou une viennoiserie. Servi jusqu’à 12 h.</span></li>
+        <li><span class="menu-name">Expresso</span><span class="dots"></span><span class="menu-price">1,60 €</span><span class="menu-desc">1,20 € de 6 h 30 à 12 h</span></li>
+        <li><span class="menu-name">Café crème</span><span class="dots"></span><span class="menu-price">2,30 €</span></li>
+        <li><span class="menu-name">Grand café crème</span><span class="dots"></span><span class="menu-price">3,40 €</span></li>
+        <li><span class="menu-name">Cappuccino <em>chantilly ou mousse de lait</em></span><span class="dots"></span><span class="menu-price">4,00 €</span></li>
+        <li><span class="menu-name">Thé, tisane</span><span class="dots"></span><span class="menu-price">3,60 €</span></li>
+        <li><span class="menu-name">Orange ou citron pressé <em>25 cl</em></span><span class="dots"></span><span class="menu-price">4,80 €</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 12 h : MIDI -->
+  <section class="hour hour-midi" id="midi" aria-labelledby="t-midi">
+    <div class="wrap">
+      <div class="hour-head">
+        <p class="hour-mark" aria-hidden="true">12h</p>
+        <h2 id="t-midi">Le déjeuner</h2>
+        <p class="hour-lead">Cuisine faite sur place, servie de 12 h à 15 h du mardi au samedi. Le menu du marché est à l’ardoise.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="La carte du déjeuner">
+        <button role="tab" id="tab-marche" aria-controls="p-marche" aria-selected="true">Menu du marché</button>
+        <button role="tab" id="tab-indus" aria-controls="p-indus" aria-selected="false" tabindex="-1">Les Indus</button>
+        <button role="tab" id="tab-bistrot" aria-controls="p-bistrot" aria-selected="false" tabindex="-1">Classiques bistrot</button>
+        <button role="tab" id="tab-salades" aria-controls="p-salades" aria-selected="false" tabindex="-1">Salades</button>
+        <button role="tab" id="tab-desserts" aria-controls="p-desserts" aria-selected="false" tabindex="-1">Desserts</button>
+      </div>
+
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="p-marche" aria-labelledby="tab-marche">
+          <h3>Menu du marché <small>sur ardoise</small></h3>
+          <ul class="menu">
+            <li><span class="menu-name">Entrée + plat + dessert</span><span class="dots"></span><span class="menu-price">19,00 €</span></li>
+            <li><span class="menu-name">Entrée + plat</span><span class="dots"></span><span class="menu-price">17,50 €</span></li>
+            <li><span class="menu-name">Plat + dessert</span><span class="dots"></span><span class="menu-price">17,50 €</span></li>
+            <li><span class="menu-name">Plat du jour</span><span class="dots"></span><span class="menu-price">13,50 €</span></li>
+            <li><span class="menu-name">Entrée</span><span class="dots"></span><span class="menu-price">6,50 €</span></li>
+            <li><span class="menu-name">Menu enfant <em>jusqu’à 12 ans</em></span><span class="dots"></span><span class="menu-price">13,00 €</span><span class="menu-desc">Un sirop, nuggets de poulet, jambon blanc ou steak haché, frites, une boule de glace</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-indus" aria-labelledby="tab-indus">
+          <h3>Les Indus <small>signatures de la maison</small></h3>
+          <ul class="menu">
+            <li><span class="menu-name">Induscroque</span><span class="dots"></span><span class="menu-price">15,00 €</span><span class="menu-desc">Croque-monsieur, sauce comté et poivre</span></li>
+            <li><span class="menu-name">Indusburger</span><span class="dots"></span><span class="menu-price">17,50 €</span><span class="menu-desc">Steak, fromage, sauce comté et poivre</span></li>
+            <li><span class="menu-name">Suprême de poulet Gaston Gérard</span><span class="dots"></span><span class="menu-price">17,00 €</span><span class="menu-desc">Sauce comté, poivre, moutarde et paprika</span></li>
+            <li><span class="menu-name">Entrecôte 300 g</span><span class="dots"></span><span class="menu-price">23,00 €</span><span class="menu-desc">Sauce comté et poivre</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-bistrot" aria-labelledby="tab-bistrot">
+          <h3>Les classiques bistrot</h3>
+          <ul class="menu">
+            <li><span class="menu-name">Escargots, les 6</span><span class="dots"></span><span class="menu-price">6,00 €</span></li>
+            <li><span class="menu-name">Escargots, les 12</span><span class="dots"></span><span class="menu-price">12,00 €</span></li>
+            <li><span class="menu-name">Andouillette 5A</span><span class="dots"></span><span class="menu-price">16,00 €</span></li>
+            <li><span class="menu-name">Œufs meurette</span><span class="dots"></span><span class="menu-price">16,00 €</span></li>
+            <li><span class="menu-name">Fish &amp; chips</span><span class="dots"></span><span class="menu-price">17,00 €</span></li>
+            <li><span class="menu-name">Steak tartare</span><span class="dots"></span><span class="menu-price">17,00 €</span></li>
+            <li><span class="menu-name">Brochette de bœuf mariné</span><span class="dots"></span><span class="menu-price">17,50 €</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-salades" aria-labelledby="tab-salades">
+          <h3>Salades et fraîcheur</h3>
+          <ul class="menu">
+            <li><span class="menu-name">Industrie</span><span class="dots"></span><span class="menu-price">16,00 €</span><span class="menu-desc">Poulet, œuf, tomate, parmesan</span></li>
+            <li><span class="menu-name">Hawaïenne</span><span class="dots"></span><span class="menu-price">16,00 €</span><span class="menu-desc">Crevettes, avocat, ananas, légumes croquants</span></li>
+            <li><span class="menu-name">Ceviche de poisson</span><span class="dots"></span><span class="menu-price">16,50 €</span><span class="menu-desc">Poisson du jour, mangue, citron vert</span></li>
+            <li><span class="menu-name">Carpaccio de bœuf</span><span class="dots"></span><span class="menu-price">16,50 €</span><span class="menu-desc">Parmesan, huile d’olive, poivrons</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-desserts" aria-labelledby="tab-desserts">
+          <h3>Desserts</h3>
+          <ul class="menu">
+            <li><span class="menu-name">Assiette de fromages</span><span class="dots"></span><span class="menu-price">6,50 €</span></li>
+            <li><span class="menu-name">Fromage blanc</span><span class="dots"></span><span class="menu-price">6,50 €</span><span class="menu-desc">Nature, aux herbes, à la crème, au coulis</span></li>
+            <li><span class="menu-name">Desserts maison</span><span class="dots"></span><span class="menu-price">6,50 €</span><span class="menu-desc">Mousse au chocolat, crème brûlée, panna cotta, desserts du jour</span></li>
+            <li><span class="menu-name">Café gourmand</span><span class="dots"></span><span class="menu-price">7,00 €</span></li>
+            <li><span class="menu-name">Thé gourmand</span><span class="dots"></span><span class="menu-price">8,00 €</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="menu-foot">Tous les plats, hors salades et plats du jour, sont servis avec frites maison et salade verte. Prix nets, service compris.</p>
+      <a class="btn btn-call btn-inline" href="tel:+33380302081">Réserver une table</a>
+    </div>
+  </section>
+
+  <!-- 15 h : L'APRÈS-MIDI -->
+  <section class="hour hour-aprem" id="aprem" aria-labelledby="t-aprem">
+    <div class="wrap">
+      <div class="hour-head">
+        <p class="hour-mark" aria-hidden="true">15h</p>
+        <h2 id="t-aprem">L’après-midi</h2>
+        <p class="hour-lead">Le service du midi est fini, le café reste ouvert. Côté tasses : chocolats, chaï latte, café frappé.</p>
+      </div>
+      <ul class="menu">
+        <li><span class="menu-name">Chocolat</span><span class="dots"></span><span class="menu-price">2,40 €</span></li>
+        <li><span class="menu-name">Grand chocolat</span><span class="dots"></span><span class="menu-price">3,30 €</span></li>
+        <li><span class="menu-name">Chocolat viennois</span><span class="dots"></span><span class="menu-price">4,00 €</span></li>
+        <li><span class="menu-name">Chocolat au lait végétal de coco</span><span class="dots"></span><span class="menu-price">4,00 €</span></li>
+        <li><span class="menu-name">Chaï latte</span><span class="dots"></span><span class="menu-price">4,00 €</span></li>
+        <li><span class="menu-name">Café frappé</span><span class="dots"></span><span class="menu-price">4,00 €</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LE SOIR -->
+  <section class="hour hour-soir" id="soir" aria-labelledby="t-soir">
+    <div class="wrap">
+      <div class="hour-head">
+        <p class="hour-mark" aria-hidden="true">17h</p>
+        <h2 id="t-soir">Le soir</h2>
+        <p class="hour-lead">Les happy hours commencent à 17 h, et le café sert jusqu’à 1 h du matin : une planche, des frites maison, un verre.</p>
+      </div>
+      <h3 class="menu-title">Les planches</h3>
+      <ul class="menu">
+        <li><span class="menu-name">Fromages</span><span class="dots"></span><span class="menu-price">15,80 €</span><span class="menu-desc">Régal de Bourgogne affiné au son de moutarde, comté extra alpage 4 mois, bleu de Gex, soumaintrain</span></li>
+        <li><span class="menu-name">Charcuterie</span><span class="dots"></span><span class="menu-price">15,80 €</span><span class="menu-desc">Jambon blanc du Morvan, jambon cru serrano, mortadelle, terrine, oignons borretane au balsamique</span></li>
+        <li><span class="menu-name">Duo</span><span class="dots"></span><span class="menu-price">19,80 €</span><span class="menu-desc">Fromages et charcuterie</span></li>
+        <li><span class="menu-name">Méditerranéenne</span><span class="dots"></span><span class="menu-price">16,00 €</span><span class="menu-desc">Labneh, caviar d’aubergine, tapenade, légumes grillés, pickles, pain grillé. À partir du jeudi.</span></li>
+        <li><span class="menu-name">Barquette de frites maison <em>500 g</em></span><span class="dots"></span><span class="menu-price">5,50 €</span><span class="menu-desc">À partir du jeudi</span></li>
+        <li><span class="menu-name">Formule bouteille + planche Duo</span><span class="dots"></span><span class="menu-price">dès 34,00 €</span><span class="menu-desc">Une bouteille de 75 cl au choix parmi les blancs, rouges et rosés de la carte</span></li>
+      </ul>
+      <h3 class="menu-title">Au comptoir</h3>
+      <ul class="menu">
+        <li><span class="menu-name">Cocktails</span><span class="dots"></span><span class="menu-price">7,50 €</span><span class="menu-desc">Spritz, mojito, caïpirinha, moscow mule, espresso martini… 6,50 € en happy hour</span></li>
+        <li><span class="menu-name">Cocktails sans alcool</span><span class="dots"></span><span class="menu-price">5,50 €</span><span class="menu-desc">Virgin mojito, virgin cosmopolitan, virgin spritz. 5,00 € en happy hour</span></li>
+        <li><span class="menu-name">Fürstenberg blonde pression <em>25 / 50 cl</em></span><span class="dots"></span><span class="menu-price">3,00 / 5,00 €</span><span class="menu-desc">La pinte à 4,50 € en happy hour</span></li>
+        <li><span class="menu-name">Kir ou cardinal <em>12 cl</em></span><span class="dots"></span><span class="menu-price">3,80 €</span></li>
+        <li><span class="menu-name">Ratafia de Bourgogne <em>7 cl</em></span><span class="dots"></span><span class="menu-price">4,50 €</span></li>
+        <li><span class="menu-name">Crémant <em>10 cl</em></span><span class="dots"></span><span class="menu-price">5,10 €</span></li>
+        <li><span class="menu-name">Vieux marc de Bourgogne <em>4 cl</em></span><span class="dots"></span><span class="menu-price">6,00 €</span></li>
+      </ul>
+      <p class="happy"><strong>Happy hours de 17 h à 21 h</strong> sur les cocktails et la pinte de Fürstenberg.</p>
+
+      <div class="salle">
+        <h3>Une salle privée pour 20 à 30 personnes</h3>
+        <p>Pour vos événements, sur réservation par téléphone.</p>
+        <a class="btn btn-call" href="tel:+33380302081">Réserver la salle</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRATIQUE -->
+  <section class="infos" id="infos" aria-labelledby="t-infos">
+    <div class="wrap infos-grid">
+      <div class="infos-col">
+        <h2 id="t-infos">Horaires</h2>
+        <p class="hours-line">Du mardi au samedi, 6 h 30 – 1 h</p>
+        <table class="hours-table">
+          <caption class="sr-only">Horaires d’ouverture</caption>
+          <tbody>
+            <tr data-day="2"><th scope="row">Mardi</th><td>6 h 30 – 1 h</td></tr>
+            <tr data-day="3"><th scope="row">Mercredi</th><td>6 h 30 – 1 h</td></tr>
+            <tr data-day="4"><th scope="row">Jeudi</th><td>6 h 30 – 1 h</td></tr>
+            <tr data-day="5"><th scope="row">Vendredi</th><td>6 h 30 – 1 h</td></tr>
+            <tr data-day="6"><th scope="row">Samedi</th><td>6 h 30 – 1 h</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Déjeuner servi de 12 h à 15 h. Réservation par téléphone.</p>
+      </div>
+
+      <div class="infos-col">
+        <h2>Accès</h2>
+        <address>
+          15 rue des Godrans<br>21000 Dijon<br>
+          <span class="small">À deux pas des Halles</span>
+        </address>
+        <div class="map" id="map">
+          <button type="button" class="btn btn-line btn-dark" id="map-load">Afficher la carte</button>
+          <p class="small">La carte Google ne se charge que si vous cliquez.</p>
+        </div>
+        <a class="btn btn-line btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+de+l%27Industrie+15+rue+des+Godrans+21000+Dijon" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+      </div>
+
+      <div class="infos-col">
+        <h2>Sur place</h2>
+        <p class="tags">Terrasse <span>/</span> Climatisation <span>/</span> Accessible <span>/</span> Wi-fi gratuit <span>/</span> Animaux acceptés <span>/</span> Espace fumeurs <span>/</span> Événements privés</p>
+        <h3 class="h-sub">Paiement</h3>
+        <p>Espèces, carte bancaire (Visa, Mastercard), sans contact, tickets restaurant.</p>
+        <a class="note-google" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+de+l%27Industrie+15+rue+des+Godrans+21000+Dijon" target="_blank" rel="noopener">
+          <span class="note-big">4,5<small>/5</small></span>
+          <span class="note-txt">sur Google<br>1 103 avis</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-name">Café de l’Industrie</p>
+    <ul class="foot-links">
+      <li><a href="tel:+33380302081">03 80 30 20 81</a></li>
+      <li><a href="mailto:lindustrie0479@orange.fr">lindustrie0479@orange.fr</a></li>
+      <li><a href="https://www.facebook.com/people/Caf%C3%A9-de-lIndustrie/100063795482815/" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/cafedelindustriedijon/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+    <div class="legal">
+      <p class="legal-title">Mentions légales</p>
+      <p>Maquette de démonstration réalisée par Zven (<a href="https://zvenweb.fr/">zvenweb.fr</a>). Les mentions légales du café seront ajoutées à la mise en ligne.</p>
+      <p>Ce site ne dépose aucun cookie. La carte Google n’est chargée que si vous cliquez sur «&nbsp;Afficher la carte&nbsp;».</p>
+    </div>
+    <p class="foot-zven">Maquette réalisée par <a href="https://zvenweb.fr/?pour=Caf%C3%A9+de+l%27Industrie&amp;m=restaurant">Zven</a>. Aucune photo ni aucun logo du café n’ont été repris ; horaires, adresse et carte viennent de ses pages publiques.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+33380302081" class="callbar-call">Appeler</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+de+l%27Industrie+15+rue+des+Godrans+21000+Dijon" target="_blank" rel="noopener" class="callbar-go">Itinéraire</a>
+</div>
+
+<script src="main.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette — Dallo Zio, pizzeria napolitaine à Dijon, rue du Chaignot</title>
+<meta name="description" content="Dallo Zio, pizza napoletana au 44 rue du Chaignot à Dijon : la carte et ses prix, les horaires (midi et soir en semaine), à table, en terrasse ou à emporter. Tél. 09 83 94 72 76.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#B3200F">
+<link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maquette — Dallo Zio, pizza napoletana à Dijon">
+<meta property="og:description" content="La carte, les horaires et l'adresse de Dallo Zio, 44 rue du Chaignot à Dijon. Maquette proposée par Zven.">
+<meta property="og:image" content="https://zvenweb.fr/maquettes/dallo-zio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://zvenweb.fr/maquettes/dallo-zio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800;900&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css?v=14">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Dallo Zio",
+  "servesCuisine": ["Pizza napolitaine", "Cuisine italienne"],
+  "telephone": "+33983947276",
+  "email": "dallozio21@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "44 rue du Chaignot",
+    "postalCode": "21000",
+    "addressLocality": "Dijon",
+    "addressCountry": "FR"
+  },
+  "acceptsReservations": true,
+  "paymentAccepted": "Espèces, carte bancaire, sans contact, Apple Pay, ticket restaurant, virement",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "11:45", "closes": "13:45"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "19:00", "closes": "21:45"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="bandeau" id="bandeau" role="note">
+  <p>Maquette Zven — pas le site officiel. <a href="https://zvenweb.fr/?pour=Dallo+Zio&amp;m=restaurant">zvenweb.fr</a></p>
+</div>
+
+<a class="evitement" href="#carte">Aller à la carte</a>
+
+<header class="couvercle">
+  <div class="couvercle__cadre">
+    <p class="couvercle__sur">Pizza napoletana <span aria-hidden="true">·</span> Dijon</p>
+    <h1 class="logo" aria-label="Dallo Zio">
+      <span class="logo__l1" aria-hidden="true">Dallo</span>
+      <span class="logo__l2" aria-hidden="true">Zi<svg class="pizza" viewBox="0 0 100 100" focusable="false">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="7"/>
+        <circle cx="50" cy="50" r="36" fill="currentColor"/>
+        <g fill="var(--carton)">
+          <ellipse cx="38" cy="36" rx="7" ry="5.5"/>
+          <ellipse cx="63" cy="42" rx="6" ry="5"/>
+          <ellipse cx="45" cy="63" rx="6.5" ry="5"/>
+          <ellipse cx="66" cy="64" rx="4.5" ry="4"/>
+          <ellipse cx="30" cy="54" rx="4" ry="3.5"/>
+        </g>
+        <g fill="none" stroke="var(--carton)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M52 27c6-4 12-2 13 3-5 3-11 2-13-3z"/>
+          <path d="M33 70c2-6 8-8 12-5-2 5-8 7-12 5z"/>
+          <path d="M70 52c5 1 7 6 4 10-4-2-6-6-4-10z"/>
+        </g>
+        <g stroke="var(--carton)" stroke-width="1.6" stroke-dasharray="3 3" opacity=".9">
+          <line x1="50" y1="14" x2="50" y2="86"/>
+          <line x1="14" y1="50" x2="86" y2="50"/>
+          <line x1="24.5" y1="24.5" x2="75.5" y2="75.5"/>
+          <line x1="75.5" y1="24.5" x2="24.5" y2="75.5"/>
+        </g>
+      </svg></span>
+    </h1>
+    <p class="couvercle__adresse">44 rue du Chaignot<br>21000 Dijon</p>
+
+    <p class="pancarte" id="pancarte" aria-live="polite">
+      <span class="pancarte__etat">Midi et soir</span>
+      <span class="pancarte__detail">du lundi au vendredi</span>
+    </p>
+
+    <div class="tampon" role="img" aria-label="Note Google : 4,9 sur 5, 752 avis, relevé en décembre 2026">
+      <span class="tampon__note">4,9</span>
+      <span class="tampon__txt">sur Google</span>
+      <span class="tampon__txt">752 avis</span>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn--plein" href="tel:+33983947276">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        Appeler <span class="btn__num">09 83 94 72 76</span>
+      </a>
+      <a class="btn btn--trait" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dallo+Zio+44+rue+du+Chaignot+21000+Dijon" target="_blank" rel="noopener">Itinéraire</a>
+    </div>
+  </div>
+  <p class="pliure" aria-hidden="true"><span>ouvrir ici</span></p>
+</header>
+
+<main>
+
+  <section class="maison" aria-labelledby="maison-t">
+    <p class="maison__sur">La pizza qui porte le nom de la maison</p>
+    <h2 id="maison-t" class="maison__nom">Dallo Zio</h2>
+    <p class="maison__ing">Tomate, mozzarella, jambon blanc, pesto, burrata.</p>
+    <p class="maison__prix">20&nbsp;€</p>
+  </section>
+
+  <figure class="photo" aria-label="Emplacement réservé à une photo du restaurant">
+    <svg class="photo__pizza" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="50" cy="50" r="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 4"/></svg>
+    <figcaption>Votre plus belle pizza ici</figcaption>
+  </figure>
+
+  <section class="carte" id="carte" aria-labelledby="carte-t">
+    <div class="carte__tete">
+      <h2 id="carte-t" class="titre">La carte</h2>
+      <p class="carte__intro">Comme sur le côté du carton : cochez ce qui vous fait envie, votre liste et le total restent en bas de l'écran pendant que vous appelez pour commander à emporter ou réserver.</p>
+    </div>
+
+    <div class="carte__outils">
+      <div class="onglets" role="tablist" aria-label="Rubriques de la carte" hidden>
+        <button type="button" role="tab" aria-controls="p-classiques" aria-selected="true">Classiques</button>
+        <button type="button" role="tab" aria-controls="p-creations" aria-selected="false" tabindex="-1">Créations</button>
+        <button type="button" role="tab" aria-controls="p-panini" aria-selected="false" tabindex="-1">Panini</button>
+        <button type="button" role="tab" aria-controls="p-taglieri" aria-selected="false" tabindex="-1">Planches</button>
+        <button type="button" role="tab" aria-controls="p-dolci" aria-selected="false" tabindex="-1">Desserts</button>
+        <button type="button" role="tab" aria-controls="p-boire" aria-selected="false" tabindex="-1">À boire</button>
+      </div>
+      <label class="interrupteur" hidden>
+        <input type="checkbox" id="sans-viande">
+        <span>Sans viande ni poisson</span>
+      </label>
+    </div>
+
+    <div class="carte__ticket">
+<section class="carte__pan" id="p-classiques" aria-labelledby="p-classiques-t" role="tabpanel">
+<h3 class="filet" id="p-classiques-t"><span>Les classiques</span></h3>
+<ul class="plats">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Marinara" data-prix="10"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Marinara</span><span class="plat__prix">10 €</span><span class="plat__ing">Tomate, ail, origan, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Margherita" data-prix="11"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Margherita</span><span class="plat__prix">11 €</span><span class="plat__ing">Tomate, mozzarella, basilic, fromage râpé</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Margherita di bufala" data-prix="13"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Margherita di bufala</span><span class="plat__prix">13 €</span><span class="plat__ing">Tomate, mozzarella de bufflonne, basilic, fromage râpé</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Napoletana" data-prix="13" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Napoletana</span><span class="plat__prix">13 €</span><span class="plat__ing">Tomate, ail, origan, anchois, câpres, olives</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Prosciutto" data-prix="14" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Prosciutto</span><span class="plat__prix">14 €</span><span class="plat__ing">Tomate, mozzarella, jambon blanc, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="4 Formaggi" data-prix="14"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">4 Formaggi</span><span class="plat__prix">14 €</span><span class="plat__ing">Mozzarella, gorgonzola, provola fumée, fromage râpé. Possible avec base tomate</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Imbottito" data-prix="15" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Imbottito</span><span class="plat__prix">15 €</span><span class="plat__ing">Pizza fermée type calzone : tomate, mozzarella, jambon blanc, basilic, fromage râpé</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Prosciutto e funghi" data-prix="16" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Prosciutto e funghi</span><span class="plat__prix">16 €</span><span class="plat__ing">Tomate, mozzarella, jambon blanc, champignons, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Vegetariana" data-prix="16"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Vegetariana</span><span class="plat__prix">16 €</span><span class="plat__ing">Tomate, mozzarella, champignons, poivrons, oignons rouges, tomates cerises, fromage râpé, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Piccante" data-prix="16" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Piccante</span><span class="plat__prix">16 €</span><span class="plat__ing">Tomate, mozzarella, charcuterie épicée, basilic, poivrons</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Quattro stagioni" data-prix="17" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Quattro stagioni</span><span class="plat__prix">17 €</span><span class="plat__ing">Tomate, mozzarella, jambon blanc, artichauts, olives taggiasca, champignons</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Parma" data-prix="18" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Parma</span><span class="plat__prix">18 €</span><span class="plat__ing">Tomate, mozzarella, jambon cru, copeaux de grana padano, roquette</span></button></li>
+</ul>
+</section>
+<section class="carte__pan" id="p-creations" aria-labelledby="p-creations-t" role="tabpanel">
+<h3 class="filet" id="p-creations-t"><span>Les créations</span></h3>
+<ul class="plats">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Tropeana" data-prix="17" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Tropeana</span><span class="plat__prix">17 €</span><span class="plat__ing">Tomate, mozzarella, saucisse calabraise pimentée (nduja), oignon rouge</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Mandatoriccio" data-prix="18" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Mandatoriccio</span><span class="plat__prix">18 €</span><span class="plat__ing">Tomate, mozzarella, charcuterie épicée, champignons, gorgonzola</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Mortadella e pistacchio" data-prix="18" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Mortadella e pistacchio</span><span class="plat__prix">18 €</span><span class="plat__ing">Mortadelle de Bologne, mozzarella, pesto de pistache maison, fromage râpé, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Golosa" data-prix="19" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Golosa</span><span class="plat__prix">19 €</span><span class="plat__ing">Tomate, provola fumée, saucisse napolitaine, poivrons, olives taggiasca, fromage râpé, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Salmone" data-prix="19" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Salmone</span><span class="plat__prix">19 €</span><span class="plat__ing">Saumon fait maison façon gravlax, mozzarella, copeaux de grana padano, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Dallo Zio" data-prix="20" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Dallo Zio</span><span class="plat__prix">20 €</span><span class="plat__ing">Tomate, mozzarella, jambon blanc, pesto, burrata</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Giangurgolo" data-prix="20" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Giangurgolo</span><span class="plat__prix">20 €</span><span class="plat__ing">Crème d’aubergines maison, mozzarella, taleggio, tomates cerises du Vésuve, fromage râpé, bresaola, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Dello Chef" data-prix="20" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Dello Chef</span><span class="plat__prix">20 €</span><span class="plat__ing">Crème de courgettes maison, ricotta, tomates cerises sautées à l’ail, jambon blanc, cœur de burrata, basilic</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Calabria fumicata" data-prix="20" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Calabria fumicata</span><span class="plat__prix">20 €</span><span class="plat__ing">Tomate, provola fumée, nduja, gorgonzola, crème de courgettes maison, olives taggiasca</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Boscaiola" data-prix="20" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Boscaiola</span><span class="plat__prix">20 €</span><span class="plat__ing">Mozzarella, cèpes sautés à la poêle, copeaux de grana padano, pancetta roulée, basilic</span></button></li>
+</ul>
+</section>
+<section class="carte__pan" id="p-panini" aria-labelledby="p-panini-t" role="tabpanel">
+<h3 class="filet" id="p-panini-t"><span>Panini caldi</span></h3><p class="carte__note">Sandwichs chauds faits avec la pâte à pizza.</p>
+<ul class="plats">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Panino 4 Formaggi" data-prix="13"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Panino 4 Formaggi</span><span class="plat__prix">13 €</span><span class="plat__ing">Mozzarella, gorgonzola, provola fumée, fromage râpé</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Panino Vegetariano" data-prix="13"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Panino Vegetariano</span><span class="plat__prix">13 €</span><span class="plat__ing">Mozzarella, tomates cerises, champignons, oignon, fromage râpé</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Panino Prosciutto" data-prix="14" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Panino Prosciutto</span><span class="plat__prix">14 €</span><span class="plat__ing">Mozzarella, jambon blanc, basilic, tomates cerises</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Panino Crudo" data-prix="14" data-viande><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Panino Crudo</span><span class="plat__prix">14 €</span><span class="plat__ing">Mozzarella, jambon cru, copeaux de grana padano, tomates cerises, basilic</span></button></li>
+</ul>
+</section>
+<section class="carte__pan" id="p-taglieri" aria-labelledby="p-taglieri-t" role="tabpanel">
+<h3 class="filet" id="p-taglieri-t"><span>Taglieri</span></h3><p class="carte__note">Planches de charcuterie ou de fromages italiens.</p>
+<ul class="plats">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Planche 2 personnes" data-prix="12"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Planche 2 personnes</span><span class="plat__prix">12 €</span><span class="plat__ing">Charcuterie ou fromages italiens</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Planche 4 personnes" data-prix="24"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Planche 4 personnes</span><span class="plat__prix">24 €</span><span class="plat__ing">Charcuterie ou fromages italiens</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Planche mixte 2 personnes" data-prix="24"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Planche mixte 2 personnes</span><span class="plat__prix">24 €</span><span class="plat__ing">Charcuterie et fromages italiens</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Planche mixte 4 personnes" data-prix="48"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Planche mixte 4 personnes</span><span class="plat__prix">48 €</span><span class="plat__ing">Charcuterie et fromages italiens</span></button></li>
+</ul>
+</section>
+<section class="carte__pan" id="p-dolci" aria-labelledby="p-dolci-t" role="tabpanel">
+<h3 class="filet" id="p-dolci-t"><span>Dolci</span></h3><p class="carte__note">Tous les desserts sont faits maison.</p>
+<ul class="plats">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Glace artisanale Simone &amp; Maurice" data-prix="6"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Glace artisanale Simone &amp; Maurice</span><span class="plat__prix">6 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Panna cotta" data-prix="6"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Panna cotta</span><span class="plat__prix">6 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Mousse al cioccolato" data-prix="7"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Mousse al cioccolato</span><span class="plat__prix">7 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Baba au rhum" data-prix="7"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Baba au rhum</span><span class="plat__prix">7 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Tiramisù" data-prix="7.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Tiramisù</span><span class="plat__prix">7,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Rotolo alla nutella" data-prix="12"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Rotolo alla nutella</span><span class="plat__prix">12 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Rotolo al pistacchio" data-prix="15"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Rotolo al pistacchio</span><span class="plat__prix">15 €</span></button></li>
+</ul>
+</section>
+<section class="carte__pan" id="p-boire" aria-labelledby="p-boire-t" role="tabpanel">
+<h3 class="filet" id="p-boire-t"><span>À boire</span></h3>
+<ul class="plats plats--court">
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Perrier 33 cl" data-prix="2.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Perrier 33 cl</span><span class="plat__prix">2,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Coca-Cola 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Coca-Cola 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Coca-Cola Zéro 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Coca-Cola Zéro 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Fanta Orange 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Fanta Orange 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Schweppes agrumes 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Schweppes agrumes 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Oasis 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Oasis 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Fuzetea 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Fuzetea 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Orangina 33 cl" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Orangina 33 cl</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="San Benedetto plate 1 L" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">San Benedetto plate 1 L</span><span class="plat__prix">3 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="San Pellegrino 50 cl" data-prix="2"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">San Pellegrino 50 cl</span><span class="plat__prix">2 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="San Pellegrino 1 L" data-prix="3.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">San Pellegrino 1 L</span><span class="plat__prix">3,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Martini blanc 6 cl" data-prix="4.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Martini blanc 6 cl</span><span class="plat__prix">4,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Lillet 12 cl" data-prix="6.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Lillet 12 cl</span><span class="plat__prix">6,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Spritz Aperol, Limoncello ou Sarti 12 cl" data-prix="7.5"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Spritz Aperol, Limoncello ou Sarti 12 cl</span><span class="plat__prix">7,50 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Moretti blonde 25 cl" data-prix="4"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Moretti blonde 25 cl</span><span class="plat__prix">4 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Moretti blonde 50 cl" data-prix="7"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Moretti blonde 50 cl</span><span class="plat__prix">7 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Bière artisanale Mémories 33 cl" data-prix="8"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Bière artisanale Mémories 33 cl</span><span class="plat__prix">8 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Café expresso" data-prix="1.6"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Café expresso</span><span class="plat__prix">1,60 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Décaféiné" data-prix="1.6"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Décaféiné</span><span class="plat__prix">1,60 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Café allongé" data-prix="2"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Café allongé</span><span class="plat__prix">2 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Décaféiné allongé" data-prix="2"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Décaféiné allongé</span><span class="plat__prix">2 €</span></button></li>
+<li><button type="button" class="plat" aria-pressed="false" data-nom="Double expresso" data-prix="3"><span class="plat__case" aria-hidden="true"></span><span class="plat__nom">Double expresso</span><span class="plat__prix">3 €</span></button></li>
+</ul>
+<h4 class="filet filet--petit"><span>Vini</span></h4>
+<table class="vins"><caption class="sr">Vins italiens, prix au verre, en carafe et en bouteille</caption>
+<thead><tr><td></td><th scope="col">12,5 cl</th><th scope="col">25 cl</th><th scope="col">75 cl</th></tr></thead>
+<tbody>
+<tr><th scope="row">Montepulciano d’Abruzzo<span>Rouge · Gran Sasso · Abruzzes</span></th><td>5 €</td><td>8 €</td><td>21 €</td></tr>
+<tr><th scope="row">Nero d’Avola<span>Rouge · Caruso &amp; Minini · Sicile</span></th><td>5,50 €</td><td>9 €</td><td>24 €</td></tr>
+<tr><th scope="row">Chianti<span>Rouge · Rocca delle Macie · Toscane</span></th><td>5,50 €</td><td>9 €</td><td>24 €</td></tr>
+<tr><th scope="row">Primitivo del Salento<span>Rouge · Feudi Salentini · Pouilles</span></th><td>6 €</td><td>13 €</td><td>29 €</td></tr>
+<tr><th scope="row">Pinot Grigio Calderare<span>Blanc · Santa Sofia · Vénétie</span></th><td>4 €</td><td>7 €</td><td>18 €</td></tr>
+<tr><th scope="row">Critone<span>Blanc · Librandi · Calabre</span></th><td>5 €</td><td>8 €</td><td>21 €</td></tr>
+<tr><th scope="row">Soave Classico<span>Blanc · Le Battistelle · Vénétie</span></th><td>5 €</td><td>9 €</td><td>23 €</td></tr>
+<tr><th scope="row">Bordinese Bio<span>Rosé · Terre di Chieti · Abruzzes</span></th><td>4 €</td><td>7 €</td><td>15 €</td></tr>
+<tr><th scope="row">Regia del Moro<span>Rosé · Cantina Sociale San Severo · Pouilles</span></th><td>4 €</td><td>7 €</td><td>15 €</td></tr>
+</tbody></table>
+</section>
+
+      <p class="carte__source">Carte et prix d'après la carte publiée par le restaurant, décembre 2026.</p>
+    </div>
+  </section>
+
+  <section class="flanc" aria-labelledby="flanc-t">
+    <h2 id="flanc-t" class="titre titre--encre">Sur place<br>ou à emporter</h2>
+    <ul class="cases">
+      <li>À emporter</li>
+      <li>Terrasse</li>
+      <li>Climatisé</li>
+      <li>Accessible</li>
+      <li>Animaux acceptés</li>
+      <li>Privatisation possible</li>
+      <li>Wi-Fi gratuit</li>
+      <li class="cases__long">Desserts faits maison, glaces artisanales Simone &amp; Maurice</li>
+    </ul>
+    <h3 class="filet filet--petit filet--encre"><span>Paiement</span></h3>
+    <p class="paiement">Espèces · Carte (Visa, Mastercard, Maestro) · Sans contact · Apple Pay · Ticket restaurant · Virement</p>
+  </section>
+
+  <div class="horaires-acces">
+  <section class="horaires" id="horaires" aria-labelledby="horaires-t">
+    <h2 id="horaires-t" class="titre">Horaires</h2>
+    <table class="semaine">
+      <caption class="sr">Horaires d'ouverture de Dallo Zio</caption>
+      <tbody>
+        <tr data-jour="1"><th scope="row">Lundi</th><td>11h45 – 13h45</td><td>19h00 – 21h45</td></tr>
+        <tr data-jour="2"><th scope="row">Mardi</th><td>11h45 – 13h45</td><td>19h00 – 21h45</td></tr>
+        <tr data-jour="3"><th scope="row">Mercredi</th><td>11h45 – 13h45</td><td>19h00 – 21h45</td></tr>
+        <tr data-jour="4"><th scope="row">Jeudi</th><td>11h45 – 13h45</td><td>19h00 – 21h45</td></tr>
+        <tr data-jour="5"><th scope="row">Vendredi</th><td>11h45 – 13h45</td><td>19h00 – 21h45</td></tr>
+        <tr data-jour="6" class="ferme"><th scope="row">Samedi</th><td colspan="2">Fermé</td></tr>
+        <tr data-jour="0" class="ferme"><th scope="row">Dimanche</th><td colspan="2">Fermé</td></tr>
+      </tbody>
+    </table>
+    <p class="horaires__resa">Réservation par téléphone au <a href="tel:+33983947276">09&nbsp;83&nbsp;94&nbsp;72&nbsp;76</a>.</p>
+  </section>
+
+  <section class="acces" id="acces" aria-labelledby="acces-t">
+    <h2 id="acces-t" class="sr">Adresse et contact</h2>
+    <p class="acces__rue">44 rue<br>du Chaignot</p>
+    <p class="acces__ville">21000 Dijon</p>
+    <div class="actions actions--encre">
+      <a class="btn btn--plein" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dallo+Zio+44+rue+du+Chaignot+21000+Dijon" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+      <a class="btn btn--trait" href="tel:+33983947276">09 83 94 72 76</a>
+    </div>
+    <p class="acces__mail"><a href="mailto:dallozio21@gmail.com">dallozio21@gmail.com</a></p>
+  </section>
+  </div>
+
+</main>
+
+<footer class="pied">
+  <p class="pied__nom">Dallo Zio <span>Pizza napoletana · 44 rue du Chaignot, Dijon</span></p>
+  <p class="pied__zven">Maquette conçue par <a href="https://zvenweb.fr/?pour=Dallo+Zio&amp;m=restaurant">Zven (zvenweb.fr)</a>, sans photo ni logo du restaurant ; carte et prix d'après la carte publiée.</p>
+</footer>
+
+<div class="barre" id="barre">
+  <button type="button" class="barre__liste" id="ouvrir-liste" aria-controls="liste" aria-expanded="false" hidden>
+    <span class="barre__mot">Ma liste</span>
+    <span class="barre__compte" id="compte">0</span>
+    <span class="barre__total" id="total">0 €</span>
+  </button>
+  <a class="barre__btn barre__btn--appel" href="tel:+33983947276">Appeler</a>
+  <a class="barre__btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dallo+Zio+44+rue+du+Chaignot+21000+Dijon" target="_blank" rel="noopener">Itinéraire</a>
+</div>
+
+<div class="liste" id="liste" role="dialog" aria-modal="false" aria-labelledby="liste-t" hidden>
+  <div class="liste__tete">
+    <h2 id="liste-t">Ma liste</h2>
+    <button type="button" class="liste__fermer" id="fermer-liste" aria-label="Fermer la liste">Fermer</button>
+  </div>
+  <ul class="liste__lignes" id="lignes"></ul>
+  <p class="liste__total">Total indicatif <strong id="total2">0 €</strong></p>
+  <p class="liste__aide">Rien n'est envoyé : appelez et lisez votre liste.</p>
+  <div class="liste__actions">
+    <a class="btn btn--plein" href="tel:+33983947276">Appeler pour commander</a>
+    <button type="button" class="btn btn--trait" id="vider">Tout décocher</button>
+  </div>
+</div>
+
+<script src="main.js?v=6" defer></script>
+</body>
+</html>
