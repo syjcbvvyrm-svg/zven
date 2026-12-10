@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette — Le Bistrot du Coin, bar à vin et cave place Ziem à Beaune</title>
+<meta name="description" content="Maquette de site pour Le Bistrot du Coin (BDC), bar et cave à vin au 2 place Félix-Ziem à Beaune : l’ardoise des vins, les spiritueux, les horaires et l’itinéraire.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1510">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maquette — Le Bistrot du Coin, bar à vin à Beaune">
+<meta property="og:description" content="L’ardoise des vins et la carte de la Côte, place Ziem à Beaune. Maquette proposée par Zven.">
+<meta property="og:image" content="https://zvenweb.fr/maquettes/bistrot-du-coin-beaune/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://zvenweb.fr/maquettes/bistrot-du-coin-beaune/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Sofia+Sans+Condensed:wght@500;600;800;900&display=swap">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+
+<div class="bandeau" id="bandeau" role="note">
+  <p><span class="long">Maquette proposée par Zven — ce n’est pas le site officiel du Bistrot du Coin.</span><span class="court" aria-hidden="true">Maquette Zven — pas le site officiel du BDC.</span> <a href="https://zvenweb.fr/?pour=Le+Bistrot+du+Coin&amp;m=restaurant">zvenweb.fr</a></p>
+</div>
+
+<a class="evitement" href="#vins">Aller à l’ardoise des vins</a>
+
+<header class="hero mur" id="haut">
+  <div class="hero__texte">
+    <div class="hero__haut">
+      <p class="surtitre">Bar à vin · cave · Beaune</p>
+      <div class="pancarte" id="pancarte" aria-live="polite">
+        <svg class="pancarte__fil" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path d="M8 40 L60 6 L112 40" fill="none" stroke="#2a1d12" stroke-width="2"/><circle cx="60" cy="6" r="5" fill="#3a3a3a"/><circle cx="58.5" cy="4.5" r="1.6" fill="#9a9a9a"/></svg>
+        <div class="pancarte__ardoise">
+          <span class="pancarte__etat" id="etat">Ouvert ce soir</span>
+          <span class="pancarte__detail" id="etat-detail">18 h – 1 h</span>
+        </div>
+      </div>
+    </div>
+    <h1 class="titre"><span>Le Bistrot</span> <span>du Coin</span></h1>
+    <p class="chapeau">Bar et cave à vin, place Ziem. Des vins au verre ou à la bouteille, tous les soirs dès 18&nbsp;h, sauf le mercredi.</p>
+    <div class="actions" id="actions-haut">
+      <a class="btn btn--encre" href="tel:+33380218990"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>Appeler</a>
+      <a class="btn btn--ligne" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Bistrot+du+Coin+2+place+F%C3%A9lix+Ziem+21200+Beaune" target="_blank" rel="noopener">Itinéraire</a>
+    </div>
+  </div>
+
+  <section class="cadre cadre--bois vins" id="vins" aria-labelledby="t-vins">
+    <div class="ardoise">
+      <div class="vins__entete">
+        <h2 class="craie-titre" id="t-vins">L’ardoise des vins</h2>
+        <p class="craie-petit">Touchez un vin&nbsp;: son village s’entoure.</p>
+      </div>
+      <div class="vins__grille">
+        <div class="vins__carte" id="carte-cote">
+          <svg class="cote" viewBox="0 0 320 240" role="img" aria-labelledby="cote-titre">
+            <title id="cote-titre">Carte à la craie de la Côte, de Morey-Saint-Denis à Givry, avec Beaune au milieu</title>
+            <g class="cote__fleches">
+              <path id="f-sud" class="fleche" d="M276 194 V226 M268 217 L276 227 L284 217"/>
+              <text x="266" y="214" class="lieu lieu--loin" text-anchor="end" id="t-sud">vers le Rhône</text>
+            </g>
+            <path class="trait" id="trait-cote" d="M255 33 C240 52 213 74 194 90 C186 97 180 98 176 101 C158 108 144 108 137 110 C130 116 126 122 124 128 C112 132 96 134 87 139 M105 165 C112 174 120 180 124 188"/>
+            <g class="villages">
+              <g data-lieu="morey"><circle cx="255" cy="33" r="4"/><text x="239" y="44" text-anchor="end" class="lieu">Morey-Saint-Denis</text></g>
+              <g data-lieu="volnay"><circle cx="137" cy="110" r="4"/><text x="121" y="114" text-anchor="end" class="lieu">Volnay</text></g>
+              <g data-lieu="santenay"><circle cx="87" cy="139" r="4"/><text x="71" y="143" text-anchor="end" class="lieu">Santenay</text></g>
+              <g data-lieu="mercurey"><circle cx="105" cy="165" r="4"/><text x="89" y="169" text-anchor="end" class="lieu">Mercurey</text></g>
+              <g data-lieu="givry"><circle cx="124" cy="188" r="4"/><text x="140" y="192" class="lieu">Givry</text></g>
+            </g>
+            <g class="ici">
+              <path d="M180 88 l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.1-5.4 3.1 1.3-6-4.5-4 6-.6z"/>
+              <text x="198" y="96" class="lieu lieu--ici">Beaune<tspan class="lieu--bdc"> · le BDC</tspan></text>
+            </g>
+            <path class="entoure" id="entoure" d="M-16 -2 C-15 -12 -2 -15 9 -12 C18 -9 19 2 13 9 C6 15 -9 15 -15 7 C-18 2 -16 -6 -10 -10" transform="translate(-100 -100)"/>
+          </svg>
+        </div>
+        <div class="choix" id="choix" aria-live="polite">
+          <p class="choix__nom" id="choix-nom">Beaune, place Ziem</p>
+          <p class="choix__prix" id="choix-prix">Vous êtes ici. Choisissez un verre.</p>
+          <p class="choix__lieu" id="choix-lieu"></p>
+        </div>
+      </div>
+
+      <div class="liste">
+        <div class="liste__tete" aria-hidden="true">
+          <span></span>
+          <span class="ico" title="le verre"><svg viewBox="0 0 20 28"><path d="M4 2h12c0 7-2 11-6 11S4 9 4 2zM10 13v10M5 25h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <span class="ico" title="la bouteille"><svg viewBox="0 0 20 28"><path d="M8 2h4v6c3 1.5 4 3.5 4 6v12H4V14c0-2.5 1-4.5 4-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        </div>
+
+        <h3 class="liste__cat">Les blancs</h3>
+        <ul class="vins__liste" role="list">
+          <li><button type="button" data-lieu="rhone" data-region="Vallée du Rhône"><span class="v">Côtes du Rhône 2019 <em>Domaine Aloès</em></span><span class="p">5,00</span><span class="p">30,00</span></button></li>
+          <li><button type="button" data-lieu="givry" data-region="Givry, Côte chalonnaise"><span class="v">Givry «&nbsp;Teppe des Chenevés&nbsp;» 2020 <em>Ragot</em></span><span class="p">9,00</span><span class="p">54,00</span></button></li>
+          <li><button type="button" data-lieu="santenay" data-region="Santenay, Côte de Beaune"><span class="v">Santenay 2018 <em>Girardin</em></span><span class="p p--vide">–</span><span class="p">60,00</span></button></li>
+        </ul>
+
+        <h3 class="liste__cat">Les rouges</h3>
+        <ul class="vins__liste" role="list">
+          <li><button type="button" data-lieu="" data-region=""><span class="v">Syrah «&nbsp;Pierres sèches&nbsp;» 2014 <em>Gauthier</em></span><span class="p">7,00</span><span class="p">42,00</span></button></li>
+          <li><button type="button" data-lieu="mercurey" data-region="Mercurey, Côte chalonnaise"><span class="v">Mercurey vieilles vignes 2020 <em>Raquillet</em></span><span class="p">8,00</span><span class="p">48,00</span></button></li>
+          <li><button type="button" data-lieu="morey" data-region="Morey-Saint-Denis, Côte de Nuits"><span class="v">Morey-Saint-Denis 2020 <em>Michelot</em></span><span class="p p--vide">–</span><span class="p">60,00</span></button></li>
+          <li><button type="button" data-lieu="volnay" data-region="Volnay, Côte de Beaune"><span class="v">Volnay 2018 <em>Bouley</em></span><span class="p p--vide">–</span><span class="p">90,00</span></button></li>
+        </ul>
+        <p class="craie-petit liste__note">Prix en euros. D’après l’ardoise publiée sur votre page&nbsp;; vins et prix à mettre à jour.</p>
+      </div>
+    </div>
+  </section>
+</header>
+
+<main>
+  <section class="mur mur--suite" id="carte" aria-labelledby="t-mur">
+    <div class="contenu">
+      <h2 class="t2" id="t-mur">Le reste du mur</h2>
+      <p class="intro">Au BDC, la carte est écrite à la craie, sur des ardoises accrochées au mur orange. Les voici.</p>
+
+      <div class="mur__ardoises">
+        <article class="cadre cadre--clair">
+          <div class="ardoise">
+            <h3 class="craie-titre">Au verre, à l’apéro</h3>
+            <ul class="ligne-prix" role="list">
+              <li><span>Gin tonic</span><b>10&nbsp;€</b></li>
+              <li><span>Spritz Saint-Germain</span><b>8&nbsp;€</b></li>
+              <li><span>Cocktail maison <small>crémant, jus de goyave, crème de mûre</small></span><b>7&nbsp;€</b></li>
+              <li><span>BAB crème de cassis</span><b>5&nbsp;€</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cadre cadre--rouge">
+          <div class="ardoise">
+            <h3 class="craie-titre">Bières</h3>
+            <p class="craie-sous">Pression artisanale BAB</p>
+            <ul class="ligne-prix" role="list">
+              <li><span>30 cl</span><b>4&nbsp;€</b></li>
+              <li><span>50 cl</span><b>7&nbsp;€</b></li>
+            </ul>
+            <p class="craie-sous">Canettes 33 cl, VIF</p>
+            <ul class="ligne-prix" role="list">
+              <li><span>La Buée</span><b>6&nbsp;€</b></li>
+              <li><span>La Vienna</span><b>6&nbsp;€</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cadre cadre--vert">
+          <div class="ardoise">
+            <h3 class="craie-titre">Sans alcool</h3>
+            <ul class="ligne-prix" role="list">
+              <li><span>Perrier, ice tea, Orangina</span><b>4&nbsp;€</b></li>
+              <li><span>Ginger beer, tonic water</span><b>4&nbsp;€</b></li>
+              <li><span>Jus de fruit <small>goyave, tomate, pomme, abricot, fraise</small></span><b>4&nbsp;€</b></li>
+              <li><span>Eau plate</span><b>3&nbsp;€</b></li>
+              <li><span>Café</span><b>2&nbsp;€</b></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cadre cadre--bois mur__grande">
+          <div class="ardoise">
+            <h3 class="craie-titre">Spiritueux <span class="craie-sous">le verre de 4 cl</span></h3>
+            <div class="spiritueux">
+              <div>
+                <h4>Gin</h4>
+                <ul class="ligne-prix" role="list">
+                  <li><span>Bombay</span><b>6&nbsp;€</b></li>
+                  <li><span>Tanqueray</span><b>6&nbsp;€</b></li>
+                  <li><span>Hendrick’s</span><b>6&nbsp;€</b></li>
+                  <li><span>Citadelle</span><b>6&nbsp;€</b></li>
+                  <li><span>Drouin</span><b>6&nbsp;€</b></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Whisky</h4>
+                <ul class="ligne-prix" role="list">
+                  <li><span>Woodford Reserve</span><b>10&nbsp;€</b></li>
+                  <li><span>Nikka From the Barrel</span><b>10&nbsp;€</b></li>
+                  <li><span>Big Peat</span><b>10&nbsp;€</b></li>
+                  <li><span>Bruichladdich</span><b>10&nbsp;€</b></li>
+                  <li><span>The Chita</span><b>12&nbsp;€</b></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Rhum</h4>
+                <ul class="ligne-prix" role="list">
+                  <li><span>Havana Club</span><b>5&nbsp;€</b></li>
+                  <li><span>Plantation Pineapple</span><b>10&nbsp;€</b></li>
+                  <li><span>Diplomático</span><b>10&nbsp;€</b></li>
+                  <li><span>Dictador 12 ans</span><b>10&nbsp;€</b></li>
+                  <li><span>Millonario 15 ans</span><b>12&nbsp;€</b></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Eaux-de-vie et liqueurs</h4>
+                <ul class="ligne-prix" role="list">
+                  <li><span>Poire williams</span><b>10&nbsp;€</b></li>
+                  <li><span>Mirabelle</span><b>10&nbsp;€</b></li>
+                  <li><span>Framboise sauvage</span><b>10&nbsp;€</b></li>
+                  <li><span>Marc de Bourgogne</span><b>10&nbsp;€</b></li>
+                  <li><span>Prunelle</span><b>10&nbsp;€</b></li>
+                  <li><span>Chartreuse jaune ou verte</span><b>10&nbsp;€</b></li>
+                  <li><span>Chartreuse jaune ou verte VEP</span><b>20&nbsp;€</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="source source--mur">D’après les ardoises publiées sur votre page&nbsp;; prix à mettre à jour.</p>
+      <p class="grignoter"><span class="grignoter__mot">À grignoter</span> Des planches de charcuterie et de fromage, pour accompagner le vin.</p>
+    </div>
+  </section>
+
+  <section class="etiquette-zone" aria-labelledby="t-etiquette">
+    <div class="contenu">
+      <div class="etiquette">
+        <p class="etiquette__haut">Bar &amp; cave à vin</p>
+        <h2 class="etiquette__nom" id="t-etiquette">Le Bistrot du Coin</h2>
+        <p class="etiquette__appellation">Appellation&nbsp;: place Ziem, Beaune</p>
+        <ul class="etiquette__liste" role="list">
+          <li><b>À emporter</b> vins et boissons de la cave</li>
+          <li><b>Dégustation de vin</b> pour les groupes, sur réservation</li>
+          <li><b>Événements privés</b> sur demande</li>
+          <li><b>Sur place</b> salle climatisée, wifi gratuit, espace fumeurs</li>
+          <li><b>Accès facile</b> pour les personnes à mobilité réduite</li>
+        </ul>
+        <p class="etiquette__bas">Espèces · sans contact · Visa · Mastercard · Maestro</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="acces" id="acces" aria-labelledby="t-acces">
+    <div class="contenu acces__grille">
+      <div class="cadre cadre--bois horaires">
+        <div class="ardoise">
+          <h2 class="craie-titre">Horaires</h2>
+          <ul class="jours" id="jours" role="list">
+            <li data-j="1"><span>Lundi</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+            <li data-j="2"><span>Mardi</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+            <li data-j="3" class="repos"><span>Mercredi</span><b>Repos</b></li>
+            <li data-j="4"><span>Jeudi</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+            <li data-j="5"><span>Vendredi</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+            <li data-j="6"><span>Samedi</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+            <li data-j="0"><span>Dimanche</span><b>18&nbsp;h – 1&nbsp;h</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="acces__texte">
+        <h2 class="t2" id="t-acces">Au coin de la place Ziem</h2>
+        <p class="adresse">2 place Félix-Ziem<br>21200 Beaune</p>
+        <p class="acces__tel"><a href="tel:+33380218990">03&nbsp;80&nbsp;21&nbsp;89&nbsp;90</a></p>
+        <p>Pour une dégustation en groupe ou une soirée privée, appelez le bar.</p>
+        <div class="actions" id="actions-bas">
+          <a class="btn btn--encre" href="tel:+33380218990">Appeler</a>
+          <a class="btn btn--ligne" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Bistrot+du+Coin+2+place+F%C3%A9lix+Ziem+21200+Beaune" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+        <ul class="reseaux" role="list">
+          <li><a href="https://instagram.com/lebistrotducoin21200/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://facebook.com/lebistrotducoin21200/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="contenu">
+    <p class="pied__nom">Le Bistrot du Coin · BDC</p>
+    <p class="pied__zven">Maquette réalisée par Zven (<a href="https://zvenweb.fr/?pour=Le+Bistrot+du+Coin&amp;m=restaurant">zvenweb.fr</a>), sans photo ni logo du commerce.</p>
+    <p class="pied__modere">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
+  </div>
+</footer>
+
+<nav class="barre" id="barre" aria-label="Contacter le bar">
+  <a href="tel:+33380218990" class="barre__appel">Appeler</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Bistrot+du+Coin+2+place+F%C3%A9lix+Ziem+21200+Beaune" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script src="main.js?v=6" defer></script>
+</body>
+</html>
